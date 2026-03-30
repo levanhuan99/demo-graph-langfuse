@@ -1,0 +1,96 @@
+RAG Systems and Knowledge Graphs in Modern AI Applications
+
+Retrieval-Augmented Generation (RAG) Overview
+
+Retrieval-Augmented Generation (RAG) is a hybrid AI framework that combines the strengths
+of retrieval-based systems with generative language models. Introduced by Patrick Lewis
+and colleagues at Facebook AI Research (FAIR) in a 2020 paper titled "Retrieval-Augmented
+Generation for Knowledge-Intensive NLP Tasks," RAG has become one of the most important
+patterns for building production AI applications.
+
+RAG addresses two fundamental limitations of Large Language Models: hallucination (generating
+false information confidently) and knowledge cutoff (inability to access information after
+training). By retrieving relevant documents from an external knowledge base, RAG grounds
+the LLM's responses in factual, up-to-date information.
+
+The standard RAG pipeline consists of three stages:
+1. Indexing: Documents are chunked, converted to vector embeddings, and stored in a vector database.
+2. Retrieval: Given a user query, similar documents are retrieved using vector similarity search (ANN search).
+3. Generation: Retrieved documents are injected into the LLM prompt as context to generate the final answer.
+
+LightRAG: Knowledge Graph Enhanced RAG
+
+LightRAG is an advanced RAG system developed by HKUDS (Hong Kong University - Data Science)
+and published in a research paper in October 2024. LightRAG improves upon traditional RAG
+by integrating Knowledge Graph extraction and traversal into the retrieval process.
+
+The key innovation of LightRAG is the dual-level retrieval approach:
+- Low-level retrieval: Specific entities and their direct relationships (local context).
+- High-level retrieval: Global summaries and themes across the entire knowledge base.
+
+LightRAG extracts entities and relationships from documents using an LLM and builds a
+Knowledge Graph. During query time, LightRAG can retrieve information using different modes:
+naive mode (vector only), local mode (entity-centric), global mode (theme-centric),
+hybrid mode (local + global), and mix mode (KG + vector integrated).
+
+Knowledge Graphs in AI Systems
+
+A Knowledge Graph (KG) is a structured representation of knowledge in the form of a
+directed graph where nodes represent entities and edges represent relationships between
+entities. Knowledge Graphs encode real-world facts and their semantic relationships.
+
+Google's Knowledge Graph, launched in 2012, was one of the first large-scale KGs powering
+search engine enhancements. It contains billions of facts about people, places, organizations,
+and events, enabling Google to provide direct answers in search results.
+
+Wikidata is a free, open, collaborative knowledge base operated by the Wikimedia Foundation.
+It serves as a central storage for structured data for Wikipedia and other Wikimedia projects.
+Wikidata contains over 100 million data items.
+
+DBpedia extracts structured information from Wikipedia and makes it available as a KG.
+It is a cornerstone of the Linked Open Data cloud, connecting various open datasets.
+
+Neo4j is the world's leading graph database for storing and querying knowledge graphs.
+Neo4j uses the Cypher query language and is widely used in enterprise KG applications.
+NetworkX is a Python library for creating and analyzing graph structures, commonly used
+for smaller-scale KG work and academic research.
+
+Entity Recognition and Relation Extraction
+
+Named Entity Recognition (NER) is the task of identifying and classifying entities in
+text into predefined categories such as person names, organizations, locations, dates,
+and more. SpaCy and Stanford NLP are popular NLP libraries for NER.
+
+Relation Extraction (RE) is the task of identifying semantic relationships between entities
+in text. Together with NER, RE forms the backbone of automatic KG construction from
+unstructured text. Modern LLMs have become highly capable at performing both NER and RE,
+which is how LightRAG builds its knowledge graphs.
+
+Vector Embeddings and Semantic Search
+
+Word embeddings represent words as dense vectors in a continuous vector space where
+semantically similar words are close to each other. Word2Vec (Google, 2013), GloVe
+(Stanford, 2014), and FastText (Facebook, 2016) are foundational word embedding models.
+
+Sentence embeddings represent entire sentences or paragraphs as vectors. Models like
+BERT, Sentence-BERT, and nomic-embed-text generate high-quality sentence embeddings
+suitable for semantic search. nomic-embed-text is an open-source embedding model by
+Nomic AI that provides 768-dimensional embeddings and runs efficiently via Ollama.
+
+Approximate Nearest Neighbor (ANN) search algorithms enable efficient similarity search
+in high-dimensional vector spaces. FAISS (Facebook AI Similarity Search), developed by
+Meta AI, is a widely used library for ANN search. HNSW (Hierarchical Navigable Small
+World) graphs are the most popular ANN index structure, used in Qdrant, Milvus, and Weaviate.
+
+The Ollama Platform
+
+Ollama is an open-source platform that enables running Large Language Models locally
+on consumer hardware. It was founded in 2023 and provides a simple API and CLI for
+downloading, running, and managing LLM models. Ollama supports models including LLaMA 3,
+Mistral, Gemma, Phi, and many others. The Ollama REST API is compatible with the OpenAI
+API format, enabling easy integration with existing OpenAI-based tools.
+
+llama3 is Meta's third generation of the LLaMA open-source language model family.
+LLaMA 3 was released in April 2024 and significantly improved performance over LLaMA 2
+while maintaining open weights for community use. The 8B parameter version of LLaMA 3
+runs efficiently on consumer GPUs and through Ollama on CPU.

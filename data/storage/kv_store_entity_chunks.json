@@ -1,0 +1,570 @@
+{
+  "Artificial Intelligence": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Artificial Intelligence"
+  },
+  "Machine Learning": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9",
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 2,
+    "update_time": 1774853837,
+    "_id": "Machine Learning"
+  },
+  "Deep Learning": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Deep Learning"
+  },
+  "Natural Language Processing": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Natural Language Processing"
+  },
+  "Computer Vision": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Computer Vision"
+  },
+  "Reinforcement Learning": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9",
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 2,
+    "update_time": 1774853837,
+    "_id": "Reinforcement Learning"
+  },
+  "OpenAI": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "OpenAI"
+  },
+  "Google DeepMind": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Google DeepMind"
+  },
+  "Meta AI Research (FAIR)": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Meta AI Research (FAIR)"
+  },
+  "Hugging Face": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Hugging Face"
+  },
+  "Large Language Models (LLMs)": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Large Language Models (LLMs)"
+  },
+  "Retrieval-Augmented Generation (RAG)": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Retrieval-Augmented Generation (RAG)"
+  },
+  "Knowledge Graphs": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Knowledge Graphs"
+  },
+  "Vector Databases": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Vector Databases"
+  },
+  "Turing Award": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Turing Award"
+  },
+  "Alan Turing": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Alan Turing"
+  },
+  "Arthur Samuel": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Arthur Samuel"
+  },
+  "Supervised Learning": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Supervised Learning"
+  },
+  "Unsupervised Learning": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Unsupervised Learning"
+  },
+  "Artificial Neural Networks": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Artificial Neural Networks"
+  },
+  "Convolutional Neural Networks": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Convolutional Neural Networks"
+  },
+  "Recurrent Neural Networks": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Recurrent Neural Networks"
+  },
+  "Transformer Architecture": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Transformer Architecture"
+  },
+  "TensorFlow": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "TensorFlow"
+  },
+  "Keras": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "Keras"
+  },
+  "PyTorch": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853837,
+    "update_time": 1774853837,
+    "_id": "PyTorch"
+  },
+  "Scikit-learn": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Scikit-learn"
+  },
+  "Hugging Face Transformers": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Hugging Face Transformers"
+  },
+  "MLOps": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "MLOps"
+  },
+  "MLflow": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "MLflow"
+  },
+  "Kubeflow": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Kubeflow"
+  },
+  "Weights & Biases (wandb)": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Weights & Biases (wandb)"
+  },
+  "Feast": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Feast"
+  },
+  "Tecton": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Tecton"
+  },
+  "Hopsworks": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Hopsworks"
+  },
+  "OpenAI Gym": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "OpenAI Gym"
+  },
+  "LLaMA 3": {
+    "chunk_ids": [
+      "chunk-ca969e9b7c5df7881df7f41317116fbf",
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 2,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "LLaMA 3"
+  },
+  "LLaMA 2": {
+    "chunk_ids": [
+      "chunk-ca969e9b7c5df7881df7f41317116fbf"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "LLaMA 2"
+  },
+  "RAG Systems": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "RAG Systems"
+  },
+  "Patrick Lewis": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Patrick Lewis"
+  },
+  "Facebook AI Research (FAIR)": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Facebook AI Research (FAIR)"
+  },
+  "LightRAG": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "LightRAG"
+  },
+  "HKUDS": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "HKUDS"
+  },
+  "Google's Knowledge Graph": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Google's Knowledge Graph"
+  },
+  "Wikidata": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Wikidata"
+  },
+  "DBpedia": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "DBpedia"
+  },
+  "Neo4j": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Neo4j"
+  },
+  "NetworkX": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "NetworkX"
+  },
+  "SpaCy": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "SpaCy"
+  },
+  "Stanford NLP": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Stanford NLP"
+  },
+  "Word2Vec": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Word2Vec"
+  },
+  "GloVe": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "GloVe"
+  },
+  "FastText": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "FastText"
+  },
+  "BERT": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "BERT"
+  },
+  "Sentence-BERT": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "Sentence-BERT"
+  },
+  "nomic-embed-text": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854050,
+    "update_time": 1774854050,
+    "_id": "nomic-embed-text"
+  },
+  "FAISS": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "FAISS"
+  },
+  "Ollama Platform": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "Ollama Platform"
+  },
+  "Large Language Models": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "Large Language Models"
+  },
+  "Meta AI": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "Meta AI"
+  },
+  "entity Large Language Models": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "entity Large Language Models"
+  },
+  "entity Meta AI": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "entity Meta AI"
+  },
+  "Ollama": {
+    "chunk_ids": [
+      "chunk-ca969e9b7c5df7881df7f41317116fbf"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "Ollama"
+  }
+}

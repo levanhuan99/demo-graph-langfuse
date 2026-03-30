@@ -1,0 +1,87 @@
+Machine Learning: Concepts, Algorithms, and Applications
+
+Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to
+learn from data without being explicitly programmed for each task. The field was pioneered
+by Alan Turing, who posed the question "Can machines think?" in his 1950 paper, and
+later formalized by Arthur Samuel at IBM in 1959.
+
+Core Learning Paradigms
+
+Supervised Learning is the most common ML paradigm where a model learns from labeled
+training data. The algorithm learns a mapping from input features to output labels.
+Popular supervised learning algorithms include Linear Regression for continuous outputs,
+Logistic Regression for binary classification, Decision Trees, Random Forests, and
+Gradient Boosting algorithms like XGBoost and LightGBM.
+
+Unsupervised Learning involves finding hidden patterns in data without predefined labels.
+Key techniques include K-Means Clustering for grouping similar data points, Principal
+Component Analysis (PCA) for dimensionality reduction, and Autoencoders for learning
+compressed data representations. DBSCAN is a density-based clustering algorithm effective
+for discovering clusters of arbitrary shapes.
+
+Reinforcement Learning (RL) involves an agent learning to make decisions by taking actions
+in an environment to maximize cumulative reward. Key concepts include Markov Decision
+Processes (MDPs), Q-Learning, and Policy Gradient methods. OpenAI Gym is a popular
+toolkit for developing and comparing reinforcement learning algorithms.
+
+Semi-supervised Learning combines a small amount of labeled data with a large amount of
+unlabeled data during training. This approach is useful when labeling data is expensive
+or time-consuming.
+
+Deep Learning and Neural Networks
+
+Artificial Neural Networks (ANNs) are computing systems inspired by biological neural
+networks. A neural network consists of layers of interconnected nodes (neurons). The
+backpropagation algorithm, developed by Geoffrey Hinton and colleagues, enables efficient
+training of deep neural networks by propagating error gradients backward through the network.
+
+Convolutional Neural Networks (CNNs) are specialized for processing grid-like data such
+as images. Key architectures include AlexNet (2012) by Alex Krizhevsky, VGGNet (2014)
+by Karen Simonyan, ResNet (2015) by Kaiming He at Microsoft Research, and EfficientNet
+by Google Brain. CNNs are the backbone of image classification, object detection systems
+like YOLO, and segmentation models.
+
+Recurrent Neural Networks (RNNs) are designed to process sequential data. Long Short-Term
+Memory (LSTM) networks, developed by Sepp Hochreiter and Jürgen Schmidhuber in 1997,
+address the vanishing gradient problem in standard RNNs. Gated Recurrent Units (GRUs)
+are a simplified variant of LSTMs.
+
+The Transformer Architecture, introduced in the paper "Attention Is All You Need" (2017)
+by Vaswani et al. at Google, revolutionized NLP. Transformers use self-attention
+mechanisms to process sequences in parallel, enabling much more efficient training
+on large datasets. BERT, GPT, T5, and virtually all modern LLMs are based on the
+Transformer architecture.
+
+Key ML Libraries and Frameworks
+
+TensorFlow is an open-source ML framework developed by Google Brain. Released in 2015,
+TensorFlow supports both research and production deployment of ML models. Keras is a
+high-level API that runs on top of TensorFlow.
+
+PyTorch is an open-source ML framework developed by Meta AI. Known for its dynamic
+computation graph and pythonic interface, PyTorch became the dominant framework for
+ML research. PyTorch Lightning provides a higher-level abstraction for PyTorch training.
+
+Scikit-learn is the most widely used Python library for classical ML algorithms.
+Developed by David Cournapeau and later maintained by the open-source community,
+scikit-learn provides consistent APIs for preprocessing, feature selection, model
+training, and evaluation.
+
+Hugging Face Transformers is a library providing thousands of pretrained models for
+NLP, computer vision, and audio processing. It enables transfer learning through
+fine-tuning pre-trained models on custom datasets.
+
+ML in Production
+
+MLOps (Machine Learning Operations) is the practice of combining ML development with
+software operations to reliably deploy and maintain ML models in production. Key tools
+include MLflow for experiment tracking, Kubeflow for ML workflows on Kubernetes,
+and Weights & Biases (wandb) for experiment management.
+
+Feature Stores are centralized repositories for storing, sharing, and accessing ML features.
+Examples include Feast (open-source), Tecton, and Hopsworks. Feature stores improve
+consistency between training and serving pipelines.
+
+Model Monitoring involves tracking the performance of deployed ML models over time,
+detecting data drift and model degradation. Tools like Evidently AI and Arize AI
+specialize in ML monitoring and observability.

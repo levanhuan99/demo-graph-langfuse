@@ -1,0 +1,146 @@
+{
+  "Artificial Intelligence<SEP>Machine Learning": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Artificial Intelligence<SEP>Machine Learning"
+  },
+  "Deep Learning<SEP>Knowledge Graphs": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Deep Learning<SEP>Knowledge Graphs"
+  },
+  "Hugging Face<SEP>OpenAI": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Hugging Face<SEP>OpenAI"
+  },
+  "Google DeepMind<SEP>Meta AI Research (FAIR)": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Google DeepMind<SEP>Meta AI Research (FAIR)"
+  },
+  "Machine Learning<SEP>Retrieval-Augmented Generation (RAG)": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Machine Learning<SEP>Retrieval-Augmented Generation (RAG)"
+  },
+  "Artificial Intelligence<SEP>Deep Learning": {
+    "chunk_ids": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "count": 1,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "Artificial Intelligence<SEP>Deep Learning"
+  },
+  "Alan Turing<SEP>Machine Learning": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Alan Turing<SEP>Machine Learning"
+  },
+  "Supervised Learning<SEP>Unsupervised Learning": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Supervised Learning<SEP>Unsupervised Learning"
+  },
+  "Convolutional Neural Networks<SEP>Recurrent Neural Networks": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Convolutional Neural Networks<SEP>Recurrent Neural Networks"
+  },
+  "Hugging Face Transformers<SEP>Transformer Architecture": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Hugging Face Transformers<SEP>Transformer Architecture"
+  },
+  "Machine Learning<SEP>OpenAI Gym": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Machine Learning<SEP>OpenAI Gym"
+  },
+  "Artificial Neural Networks<SEP>Transformer Architecture": {
+    "chunk_ids": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "count": 1,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "Artificial Neural Networks<SEP>Transformer Architecture"
+  },
+  "LLaMA 2<SEP>LLaMA 3": {
+    "chunk_ids": [
+      "chunk-ca969e9b7c5df7881df7f41317116fbf"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "LLaMA 2<SEP>LLaMA 3"
+  },
+  "GloVe<SEP>Word2Vec": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "GloVe<SEP>Word2Vec"
+  },
+  "BERT<SEP>Sentence-BERT": {
+    "chunk_ids": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "BERT<SEP>Sentence-BERT"
+  },
+  "LLaMA 3<SEP>Ollama": {
+    "chunk_ids": [
+      "chunk-ca969e9b7c5df7881df7f41317116fbf"
+    ],
+    "count": 1,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "LLaMA 3<SEP>Ollama"
+  }
+}

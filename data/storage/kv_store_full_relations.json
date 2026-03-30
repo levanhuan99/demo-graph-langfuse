@@ -1,0 +1,90 @@
+{
+  "01_ai_overview": {
+    "relation_pairs": [
+      [
+        "Artificial Intelligence",
+        "Deep Learning"
+      ],
+      [
+        "Machine Learning",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Deep Learning",
+        "Knowledge Graphs"
+      ],
+      [
+        "Hugging Face",
+        "OpenAI"
+      ],
+      [
+        "Artificial Intelligence",
+        "Machine Learning"
+      ],
+      [
+        "Google DeepMind",
+        "Meta AI Research (FAIR)"
+      ]
+    ],
+    "count": 6,
+    "create_time": 1774853724,
+    "update_time": 1774853724,
+    "_id": "01_ai_overview"
+  },
+  "02_machine_learning": {
+    "relation_pairs": [
+      [
+        "Hugging Face Transformers",
+        "Transformer Architecture"
+      ],
+      [
+        "Artificial Neural Networks",
+        "Transformer Architecture"
+      ],
+      [
+        "Convolutional Neural Networks",
+        "Recurrent Neural Networks"
+      ],
+      [
+        "Machine Learning",
+        "OpenAI Gym"
+      ],
+      [
+        "Alan Turing",
+        "Machine Learning"
+      ],
+      [
+        "Supervised Learning",
+        "Unsupervised Learning"
+      ]
+    ],
+    "count": 6,
+    "create_time": 1774853838,
+    "update_time": 1774853838,
+    "_id": "02_machine_learning"
+  },
+  "03_rag_and_knowledge_graphs": {
+    "relation_pairs": [
+      [
+        "BERT",
+        "Sentence-BERT"
+      ],
+      [
+        "LLaMA 3",
+        "Ollama"
+      ],
+      [
+        "GloVe",
+        "Word2Vec"
+      ],
+      [
+        "LLaMA 2",
+        "LLaMA 3"
+      ]
+    ],
+    "count": 4,
+    "create_time": 1774854051,
+    "update_time": 1774854051,
+    "_id": "03_rag_and_knowledge_graphs"
+  }
+}

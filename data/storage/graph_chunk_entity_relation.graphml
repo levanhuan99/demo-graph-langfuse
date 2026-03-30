@@ -1,0 +1,730 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d13" for="edge" attr.name="truncate" attr.type="string" />
+  <key id="d12" for="edge" attr.name="created_at" attr.type="long" />
+  <key id="d11" for="edge" attr.name="file_path" attr.type="string" />
+  <key id="d10" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d9" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d8" for="edge" attr.name="description" attr.type="string" />
+  <key id="d7" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d6" for="node" attr.name="truncate" attr.type="string" />
+  <key id="d5" for="node" attr.name="created_at" attr.type="long" />
+  <key id="d4" for="node" attr.name="file_path" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Artificial Intelligence">
+      <data key="d0">Artificial Intelligence</data>
+      <data key="d1">concept</data>
+      <data key="d2">Artificial Intelligence is a branch of computer science that focuses on creating intelligent machines capable of performing tasks that typically require human intelligence.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Machine Learning">
+      <data key="d0">Machine Learning</data>
+      <data key="d1">concept</data>
+      <data key="d2">Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed.&lt;SEP&gt;Machine Learning refers to a subset of Artificial Intelligence that enables computers to learn from data without being explicitly programmed for each task.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9&lt;SEP&gt;chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt&lt;SEP&gt;data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Deep Learning">
+      <data key="d0">Deep Learning</data>
+      <data key="d1">concept</data>
+      <data key="d2">Deep Learning is a specialized form of Machine Learning that uses neural networks with many layers (hence "deep") to model complex patterns in data.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Natural Language Processing">
+      <data key="d0">Natural Language Processing</data>
+      <data key="d1">concept</data>
+      <data key="d2">Natural Language Processing is the branch of AI focused on enabling computers to understand, interpret, and generate human language.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Computer Vision">
+      <data key="d0">Computer Vision</data>
+      <data key="d1">concept</data>
+      <data key="d2">Computer Vision enables computers to interpret and understand visual information from the world.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Reinforcement Learning">
+      <data key="d0">Reinforcement Learning</data>
+      <data key="d1">method</data>
+      <data key="d2">Reinforcement Learning is a learning paradigm where an agent learns by interacting with an environment and receiving rewards or penalties.&lt;SEP&gt;Reinforcement Learning is a subset of Machine Learning that involves an agent learning to make decisions by taking actions in an environment to maximize cumulative reward.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9&lt;SEP&gt;chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt&lt;SEP&gt;data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="OpenAI">
+      <data key="d0">OpenAI</data>
+      <data key="d1">organization</data>
+      <data key="d2">OpenAI is an AI research laboratory founded in 2015 by Sam Altman, Elon Musk, Greg Brockman, and others.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Google DeepMind">
+      <data key="d0">Google DeepMind</data>
+      <data key="d1">organization</data>
+      <data key="d2">Google DeepMind is the AI research division of Alphabet Inc., formed from the merger of Google Brain and DeepMind in 2023.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Meta AI Research (FAIR)">
+      <data key="d0">Meta AI Research (FAIR)</data>
+      <data key="d1">organization</data>
+      <data key="d2">Meta AI Research (FAIR) is Facebook's AI research division, founded in 2019.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Hugging Face">
+      <data key="d0">Hugging Face</data>
+      <data key="d1">organization</data>
+      <data key="d2">Hugging Face is a company and open-source platform that hosts thousands of pre-trained AI models, founded in 2016.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Large Language Models (LLMs)">
+      <data key="d0">Large Language Models (LLMs)</data>
+      <data key="d1">concept</data>
+      <data key="d2">Large Language Models (LLMs) are neural networks trained on vast amounts of text data capable of generating human-like text, answering questions, summarizing documents, and performing reasoning tasks.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Retrieval-Augmented Generation (RAG)">
+      <data key="d0">Retrieval-Augmented Generation (RAG)</data>
+      <data key="d1">concept</data>
+      <data key="d2">Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with language generation.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Knowledge Graphs">
+      <data key="d0">Knowledge Graphs</data>
+      <data key="d1">concept</data>
+      <data key="d2">Knowledge Graphs are structured representations of information as a network of entities and their relationships, used in AI systems to represent domain knowledge explicitly.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Vector Databases">
+      <data key="d0">Vector Databases</data>
+      <data key="d1">concept</data>
+      <data key="d2">Vector Databases store high-dimensional vector embeddings and enable semantic similarity search.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Turing Award">
+      <data key="d0">Turing Award</data>
+      <data key="d1">award</data>
+      <data key="d2">The Turing Award is an annual award given to outstanding contributors in the field of computer science, with Geoffrey Hinton, Yann LeCun, and Yoshua Bengio being awarded in 2018 for their contributions to Deep Learning.</data>
+      <data key="d3">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d4">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d5">1774853724</data>
+      <data key="d6" />
+    </node>
+    <node id="Alan Turing">
+      <data key="d0">Alan Turing</data>
+      <data key="d1">person</data>
+      <data key="d2">Alan Turing is a pioneer in the field of Machine Learning who posed the question "Can machines think?" in his 1950 paper.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Arthur Samuel">
+      <data key="d0">Arthur Samuel</data>
+      <data key="d1">person</data>
+      <data key="d2">Arthur Samuel formalized the concept of Machine Learning at IBM in 1959.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Supervised Learning">
+      <data key="d0">Supervised Learning</data>
+      <data key="d1">method</data>
+      <data key="d2">Supervised Learning is a subset of Machine Learning that involves learning from labeled training data.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Unsupervised Learning">
+      <data key="d0">Unsupervised Learning</data>
+      <data key="d1">method</data>
+      <data key="d2">Unsupervised Learning is a subset of Machine Learning that involves finding hidden patterns in data without predefined labels.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Artificial Neural Networks">
+      <data key="d0">Artificial Neural Networks</data>
+      <data key="d1">concept</data>
+      <data key="d2">Artificial Neural Networks are computing systems inspired by biological neural networks.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Convolutional Neural Networks">
+      <data key="d0">Convolutional Neural Networks</data>
+      <data key="d1">method</data>
+      <data key="d2">Convolutional Neural Networks are specialized for processing grid-like data such as images.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Recurrent Neural Networks">
+      <data key="d0">Recurrent Neural Networks</data>
+      <data key="d1">method</data>
+      <data key="d2">Recurrent Neural Networks are designed to process sequential data.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Transformer Architecture">
+      <data key="d0">Transformer Architecture</data>
+      <data key="d1">concept</data>
+      <data key="d2">The Transformer Architecture, introduced in the paper "Attention Is All You Need" (2017), revolutionized NLP.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="TensorFlow">
+      <data key="d0">TensorFlow</data>
+      <data key="d1">software</data>
+      <data key="d2">TensorFlow is an open-source ML framework developed by Google Brain.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Keras">
+      <data key="d0">Keras</data>
+      <data key="d1">software</data>
+      <data key="d2">Keras is a high-level API that runs on top of TensorFlow.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="PyTorch">
+      <data key="d0">PyTorch</data>
+      <data key="d1">software</data>
+      <data key="d2">PyTorch is an open-source ML framework developed by Meta AI.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853837</data>
+      <data key="d6" />
+    </node>
+    <node id="Scikit-learn">
+      <data key="d0">Scikit-learn</data>
+      <data key="d1">software</data>
+      <data key="d2">Scikit-learn is the most widely used Python library for classical ML algorithms.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="Hugging Face Transformers">
+      <data key="d0">Hugging Face Transformers</data>
+      <data key="d1">software</data>
+      <data key="d2">Hugging Face Transformers is a library providing thousands of pretrained models for NLP, computer vision, and audio processing.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="MLOps">
+      <data key="d0">MLOps</data>
+      <data key="d1">concept</data>
+      <data key="d2">MLOps (Machine Learning Operations) is the practice of combining ML development with software operations to reliably deploy and maintain ML models in production.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="MLflow">
+      <data key="d0">MLflow</data>
+      <data key="d1">software</data>
+      <data key="d2">MLflow is a tool for experiment tracking.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="Kubeflow">
+      <data key="d0">Kubeflow</data>
+      <data key="d1">software</data>
+      <data key="d2">Kubeflow is a tool for ML workflows on Kubernetes.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="Weights &amp; Biases (wandb)">
+      <data key="d0">Weights &amp; Biases (wandb)</data>
+      <data key="d1">software</data>
+      <data key="d2">Weights &amp; Biases (wandb) is a tool for experiment management.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="Feast">
+      <data key="d0">Feast</data>
+      <data key="d1">software</data>
+      <data key="d2">Feast is an open-source feature store.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="Tecton">
+      <data key="d0">Tecton</data>
+      <data key="d1">software</data>
+      <data key="d2">Tecton is a feature store.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="Hopsworks">
+      <data key="d0">Hopsworks</data>
+      <data key="d1">software</data>
+      <data key="d2">Hopsworks is a feature store.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="OpenAI Gym">
+      <data key="d0">OpenAI Gym</data>
+      <data key="d1">software</data>
+      <data key="d2">OpenAI Gym is a popular toolkit for developing and comparing reinforcement learning algorithms.</data>
+      <data key="d3">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d4">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d5">1774853838</data>
+      <data key="d6" />
+    </node>
+    <node id="LLaMA 3">
+      <data key="d0">LLaMA 3</data>
+      <data key="d1">content</data>
+      <data key="d2">LLaMA 3 is Meta's third generation of the LLaMA open-source language model family, released in April 2024.&lt;SEP&gt;LLaMA 3 is an open-source language model that improved performance over its predecessor while maintaining open weights for community use.</data>
+      <data key="d3">chunk-ca969e9b7c5df7881df7f41317116fbf&lt;SEP&gt;chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="LLaMA 2">
+      <data key="d0">LLaMA 2</data>
+      <data key="d1">content</data>
+      <data key="d2">LLaMA 2 is a previous version of the LLaMA language model family, which was improved upon by LLaMA 3.</data>
+      <data key="d3">chunk-ca969e9b7c5df7881df7f41317116fbf</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="RAG Systems">
+      <data key="d0">RAG Systems</data>
+      <data key="d1">organization</data>
+      <data key="d2">RAG Systems is a hybrid AI framework that combines retrieval-based systems with generative language models.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Patrick Lewis">
+      <data key="d0">Patrick Lewis</data>
+      <data key="d1">person</data>
+      <data key="d2">Patrick Lewis is a researcher at Facebook AI Research (FAIR) who introduced RAG in 2020.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Facebook AI Research (FAIR)">
+      <data key="d0">Facebook AI Research (FAIR)</data>
+      <data key="d1">organization</data>
+      <data key="d2">Facebook AI Research (FAIR) is a research organization that developed the RAG framework.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="LightRAG">
+      <data key="d0">LightRAG</data>
+      <data key="d1">system</data>
+      <data key="d2">LightRAG is an advanced RAG system developed by HKUDS and published in 2024.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="HKUDS">
+      <data key="d0">HKUDS</data>
+      <data key="d1">organization</data>
+      <data key="d2">HKUDS (Hong Kong University - Data Science) is a research organization that developed LightRAG.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Google's Knowledge Graph">
+      <data key="d0">Google's Knowledge Graph</data>
+      <data key="d1">knowledgebase</data>
+      <data key="d2">Google's Knowledge Graph is a structured representation of knowledge in the form of a directed graph where nodes represent entities and edges represent relationships between entities.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Wikidata">
+      <data key="d0">Wikidata</data>
+      <data key="d1">knowledgebase</data>
+      <data key="d2">Wikidata is a free, open, collaborative knowledge base operated by the Wikimedia Foundation that contains over 100 million data items.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="DBpedia">
+      <data key="d0">DBpedia</data>
+      <data key="d1">knowledgebase</data>
+      <data key="d2">DBpedia extracts structured information from Wikipedia and makes it available as a Knowledge Graph (KG).</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Neo4j">
+      <data key="d0">Neo4j</data>
+      <data key="d1">software</data>
+      <data key="d2">Neo4j is the world's leading graph database for storing and querying knowledge graphs.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="NetworkX">
+      <data key="d0">NetworkX</data>
+      <data key="d1">software</data>
+      <data key="d2">NetworkX is a Python library for creating and analyzing graph structures, commonly used for smaller-scale KG work and academic research.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="SpaCy">
+      <data key="d0">SpaCy</data>
+      <data key="d1">software</data>
+      <data key="d2">SpaCy is a popular NLP library for Natural Language Processing tasks such as Named Entity Recognition (NER).</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Stanford NLP">
+      <data key="d0">Stanford NLP</data>
+      <data key="d1">organization</data>
+      <data key="d2">Stanford NLP is an organization that develops and maintains various NLP tools and libraries.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Word2Vec">
+      <data key="d0">Word2Vec</data>
+      <data key="d1">software</data>
+      <data key="d2">Word2Vec is a foundational word embedding model developed by Google in 2013.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="GloVe">
+      <data key="d0">GloVe</data>
+      <data key="d1">software</data>
+      <data key="d2">GloVe is a foundational word embedding model developed by Stanford University in 2014.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="FastText">
+      <data key="d0">FastText</data>
+      <data key="d1">software</data>
+      <data key="d2">FastText is a foundational word embedding model developed by Facebook in 2016.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="BERT">
+      <data key="d0">BERT</data>
+      <data key="d1">software</data>
+      <data key="d2">BERT (Bidirectional Encoder Representations from Transformers) is a language model developed by Google that generates high-quality sentence embeddings suitable for semantic search.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="Sentence-BERT">
+      <data key="d0">Sentence-BERT</data>
+      <data key="d1">software</data>
+      <data key="d2">Sentence-BERT is a software library that generates high-quality sentence embeddings suitable for semantic search.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="nomic-embed-text">
+      <data key="d0">nomic-embed-text</data>
+      <data key="d1">software</data>
+      <data key="d2">nomic-embed-text is an open-source embedding model developed by Nomic AI that provides 768-dimensional embeddings and runs efficiently via Ollama.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854050</data>
+      <data key="d6" />
+    </node>
+    <node id="FAISS">
+      <data key="d0">FAISS</data>
+      <data key="d1">software</data>
+      <data key="d2">FAISS (Facebook AI Similarity Search) is a widely used library for Approximate Nearest Neighbor (ANN) search algorithms.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854051</data>
+      <data key="d6" />
+    </node>
+    <node id="Ollama Platform">
+      <data key="d0">Ollama Platform</data>
+      <data key="d1">platform</data>
+      <data key="d2">Ollama is an open-source platform that enables running Large Language Models locally on consumer hardware.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854051</data>
+      <data key="d6" />
+    </node>
+    <node id="Large Language Models">
+      <data key="d0">Large Language Models</data>
+      <data key="d1">concept</data>
+      <data key="d2">Large Language Models is a category of AI models that generate human-like text.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854051</data>
+      <data key="d6" />
+    </node>
+    <node id="Meta AI">
+      <data key="d0">Meta AI</data>
+      <data key="d1">organization</data>
+      <data key="d2">Meta AI is an organization that develops and maintains various AI models, including LLaMA 3.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854051</data>
+      <data key="d6" />
+    </node>
+    <node id="entity Large Language Models">
+      <data key="d0">entity Large Language Models</data>
+      <data key="d1">concept</data>
+      <data key="d2">Large Language Models is a category of AI models that generate human-like text.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854051</data>
+      <data key="d6" />
+    </node>
+    <node id="entity Meta AI">
+      <data key="d0">entity Meta AI</data>
+      <data key="d1">organization</data>
+      <data key="d2">Meta AI is an organization that develops and maintains various AI models, including LLaMA 3.</data>
+      <data key="d3">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854051</data>
+      <data key="d6" />
+    </node>
+    <node id="Ollama">
+      <data key="d0">Ollama</data>
+      <data key="d3">chunk-ca969e9b7c5df7881df7f41317116fbf</data>
+      <data key="d2">The 8B parameter version of LLaMA 3 runs efficiently on consumer GPUs and through Ollama on CPU.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d5">1774854051</data>
+      <data key="d6" />
+    </node>
+    <edge source="Artificial Intelligence" target="Machine Learning">
+      <data key="d7">1.0</data>
+      <data key="d8">Artificial Intelligence is a branch that focuses on creating intelligent machines capable of performing tasks that typically require human intelligence, with Machine Learning being a subset of AI.</data>
+      <data key="d9">concept relationship,subset of</data>
+      <data key="d10">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d11">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d12">1774853724</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Artificial Intelligence" target="Deep Learning">
+      <data key="d7">1.0</data>
+      <data key="d8">Artificial Intelligence is a branch that focuses on creating intelligent machines capable of performing tasks that typically require human intelligence, with Deep Learning being a specialized form of Machine Learning.</data>
+      <data key="d9">concept relationship,specialization of</data>
+      <data key="d10">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d11">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d12">1774853724</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Machine Learning" target="Retrieval-Augmented Generation (RAG)">
+      <data key="d7">1.0</data>
+      <data key="d8">Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed, with Retrieval-Augmented Generation (RAG) being a technique that combines information retrieval with language generation.</data>
+      <data key="d9">combination of,technique relationship</data>
+      <data key="d10">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d11">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d12">1774853724</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Machine Learning" target="Alan Turing">
+      <data key="d7">1.0</data>
+      <data key="d8">Alan Turing pioneered the concept of Machine Learning.</data>
+      <data key="d9">concept,pioneer</data>
+      <data key="d10">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d11">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d12">1774853838</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Machine Learning" target="OpenAI Gym">
+      <data key="d7">1.0</data>
+      <data key="d8">Machine Learning involves the development of OpenAI Gym.</data>
+      <data key="d9">application,field</data>
+      <data key="d10">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d11">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d12">1774853838</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Deep Learning" target="Knowledge Graphs">
+      <data key="d7">1.0</data>
+      <data key="d8">Deep Learning is a specialized form of Machine Learning that uses neural networks with many layers to model complex patterns in data, with Knowledge Graphs being structured representations of information as a network of entities and their relationships.</data>
+      <data key="d9">application of,concept relationship</data>
+      <data key="d10">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d11">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d12">1774853724</data>
+      <data key="d13" />
+    </edge>
+    <edge source="OpenAI" target="Hugging Face">
+      <data key="d7">1.0</data>
+      <data key="d8">OpenAI is an AI research laboratory founded in 2015 by Sam Altman, Elon Musk, Greg Brockman, and others, with Hugging Face being a company and open-source platform that hosts thousands of pre-trained AI models.</data>
+      <data key="d9">connection between,organization relationship</data>
+      <data key="d10">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d11">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d12">1774853724</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Google DeepMind" target="Meta AI Research (FAIR)">
+      <data key="d7">1.0</data>
+      <data key="d8">Google DeepMind is the AI research division of Alphabet Inc., formed from the merger of Google Brain and DeepMind in 2023, with Meta AI Research (FAIR) being Facebook's AI research division.</data>
+      <data key="d9">connection between,organization relationship</data>
+      <data key="d10">chunk-db99ef6a9ce577bc187f72ba1a227bf9</data>
+      <data key="d11">data/sample_docs/01_ai_overview.txt</data>
+      <data key="d12">1774853724</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Supervised Learning" target="Unsupervised Learning">
+      <data key="d7">1.0</data>
+      <data key="d8">Supervised Learning is a subset of Machine Learning that involves learning from labeled training data, whereas Unsupervised Learning does not use predefined labels.</data>
+      <data key="d9">method comparison</data>
+      <data key="d10">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d11">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d12">1774853838</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Artificial Neural Networks" target="Transformer Architecture">
+      <data key="d7">1.0</data>
+      <data key="d8">Artificial Neural Networks are a type of neural network that was not explicitly mentioned as related to Transformer Architecture in the previous task.</data>
+      <data key="d9">concept comparison</data>
+      <data key="d10">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d11">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d12">1774853838</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Convolutional Neural Networks" target="Recurrent Neural Networks">
+      <data key="d7">1.0</data>
+      <data key="d8">Convolutional Neural Networks are specialized for processing grid-like data such as images, while Recurrent Neural Networks are designed to process sequential data.</data>
+      <data key="d9">method comparison</data>
+      <data key="d10">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d11">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d12">1774853838</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Transformer Architecture" target="Hugging Face Transformers">
+      <data key="d7">1.0</data>
+      <data key="d8">The Transformer Architecture revolutionized NLP and is implemented in Hugging Face Transformers.</data>
+      <data key="d9">concept,software</data>
+      <data key="d10">chunk-e6624ae93b93cd37172add53233fb38a</data>
+      <data key="d11">data/sample_docs/02_machine_learning.txt</data>
+      <data key="d12">1774853838</data>
+      <data key="d13" />
+    </edge>
+    <edge source="LLaMA 3" target="LLaMA 2">
+      <data key="d7">1.0</data>
+      <data key="d8">LLaMA 3 significantly improved performance over LLaMA 2 while maintaining open weights for community use.</data>
+      <data key="d9">community use,performance improvement</data>
+      <data key="d10">chunk-ca969e9b7c5df7881df7f41317116fbf</data>
+      <data key="d11">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d12">1774854051</data>
+      <data key="d13" />
+    </edge>
+    <edge source="LLaMA 3" target="Ollama">
+      <data key="d7">1.0</data>
+      <data key="d8">The 8B parameter version of LLaMA 3 runs efficiently on consumer GPUs and through Ollama on CPU.</data>
+      <data key="d9">efficiency,tool usage</data>
+      <data key="d10">chunk-ca969e9b7c5df7881df7f41317116fbf</data>
+      <data key="d11">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d12">1774854051</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Word2Vec" target="GloVe">
+      <data key="d7">1.0</data>
+      <data key="d8">software, word embedding models</data>
+      <data key="d9">FastText</data>
+      <data key="d10">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d11">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d12">1774854051</data>
+      <data key="d13" />
+    </edge>
+    <edge source="BERT" target="Sentence-BERT">
+      <data key="d7">1.0</data>
+      <data key="d8">software, language model</data>
+      <data key="d9">nomic-embed-text</data>
+      <data key="d10">chunk-76b577f520cfc227820f72cbe4a51de5</data>
+      <data key="d11">data/sample_docs/03_rag_and_knowledge_graphs.txt</data>
+      <data key="d12">1774854051</data>
+      <data key="d13" />
+    </edge>
+  </graph>
+</graphml>

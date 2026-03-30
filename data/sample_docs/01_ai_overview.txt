@@ -1,0 +1,74 @@
+Artificial Intelligence: An Overview
+
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating
+intelligent machines capable of performing tasks that typically require human intelligence.
+AI was formally founded as a field at the Dartmouth Conference in 1956, organized by John
+McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon.
+
+Core Subfields of Artificial Intelligence
+
+Machine Learning (ML) is a subset of AI that enables systems to learn and improve from
+experience without being explicitly programmed. The concept was introduced by Arthur Samuel
+in 1959. Machine Learning includes supervised learning, unsupervised learning, and
+reinforcement learning. Key algorithms include decision trees, support vector machines,
+random forests, and gradient boosting.
+
+Deep Learning is a specialized form of Machine Learning that uses neural networks with
+many layers (hence "deep") to model complex patterns in data. Deep Learning was
+popularized by Geoffrey Hinton, Yann LeCun, and Yoshua Bengio — collectively known as
+the "Godfathers of Deep Learning" — who were awarded the Turing Award in 2018.
+
+Natural Language Processing (NLP) is the branch of AI focused on enabling computers
+to understand, interpret, and generate human language. Key milestones include the development
+of BERT by Google in 2018, and GPT models by OpenAI starting from 2018. NLP powers
+applications like machine translation, sentiment analysis, chatbots, and text summarization.
+
+Computer Vision enables computers to interpret and understand visual information from the
+world. Convolutional Neural Networks (CNNs) revolutionized computer vision. Key applications
+include image classification, object detection, facial recognition, and autonomous driving.
+
+Reinforcement Learning is a learning paradigm where an agent learns by interacting with
+an environment and receiving rewards or penalties. DeepMind's AlphaGo, which defeated
+world champion Go player Lee Sedol in 2016, demonstrated the power of reinforcement learning.
+
+Major AI Organizations and Projects
+
+OpenAI is an AI research laboratory founded in 2015 by Sam Altman, Elon Musk, Greg Brockman,
+and others. OpenAI created the GPT series of language models and ChatGPT. In 2019, Microsoft
+invested $1 billion in OpenAI.
+
+Google DeepMind is the AI research division of Alphabet Inc., formed from the merger of
+Google Brain and DeepMind in 2023. DeepMind is known for AlphaGo, AlphaFold (protein
+structure prediction), and Gemini AI models.
+
+Meta AI Research (FAIR) is Facebook's AI research division. Meta released the LLaMA series
+of open-source large language models, which have significantly impacted the open-source AI
+community.
+
+Hugging Face is a company and open-source platform that hosts thousands of pre-trained
+AI models. It was founded in 2016 and has become the central hub for the NLP and ML
+community, offering the Transformers library.
+
+Key AI Concepts
+
+Large Language Models (LLMs) are neural networks trained on vast amounts of text data
+capable of generating human-like text, answering questions, summarizing documents, and
+performing reasoning tasks. Examples include GPT-4 by OpenAI, Gemini by Google, Claude
+by Anthropic, and LLaMA by Meta.
+
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval
+with language generation. Instead of relying solely on the model's training data, RAG
+systems retrieve relevant documents from an external knowledge base before generating
+a response. This improves accuracy and reduces hallucinations.
+
+Knowledge Graphs are structured representations of information as a network of entities
+and their relationships. They are used in AI systems to represent domain knowledge
+explicitly. Google's Knowledge Graph, introduced in 2012, powers its search engine.
+
+Vector Databases store high-dimensional vector embeddings and enable semantic similarity
+search. Examples include Pinecone, Weaviate, Milvus, Qdrant, and Chroma. Vector databases
+are essential infrastructure for modern RAG systems.
+
+AI Ethics and Safety is a growing field concerned with ensuring AI systems are fair,
+transparent, and aligned with human values. Key concerns include bias in AI models,
+privacy, accountability, and the long-term safety of advanced AI systems.

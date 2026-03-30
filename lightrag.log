@@ -1,0 +1,1609 @@
+2026-03-29 22:34:30,133 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 22:34:30,134 - lightrag - INFO - [] Process 94114 KV load full_docs with 0 records
+2026-03-29 22:34:30,134 - lightrag - INFO - [] Process 94114 KV load text_chunks with 0 records
+2026-03-29 22:34:30,134 - lightrag - INFO - [] Process 94114 KV load full_entities with 0 records
+2026-03-29 22:34:30,134 - lightrag - INFO - [] Process 94114 KV load full_relations with 0 records
+2026-03-29 22:34:30,135 - lightrag - INFO - [] Process 94114 KV load entity_chunks with 0 records
+2026-03-29 22:34:30,135 - lightrag - INFO - [] Process 94114 KV load relation_chunks with 0 records
+2026-03-29 22:34:30,135 - lightrag - INFO - [] Process 94114 KV load llm_response_cache with 0 records
+2026-03-29 22:34:30,135 - lightrag - INFO - [] Process 94114 doc status load doc_status with 0 records
+2026-03-29 22:34:30,136 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-29 22:34:50,594 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 22:34:50,595 - lightrag - INFO - [] Process 94982 KV load full_docs with 0 records
+2026-03-29 22:34:50,595 - lightrag - INFO - [] Process 94982 KV load text_chunks with 0 records
+2026-03-29 22:34:50,596 - lightrag - INFO - [] Process 94982 KV load full_entities with 0 records
+2026-03-29 22:34:50,596 - lightrag - INFO - [] Process 94982 KV load full_relations with 0 records
+2026-03-29 22:34:50,596 - lightrag - INFO - [] Process 94982 KV load entity_chunks with 0 records
+2026-03-29 22:34:50,596 - lightrag - INFO - [] Process 94982 KV load relation_chunks with 0 records
+2026-03-29 22:34:50,596 - lightrag - INFO - [] Process 94982 KV load llm_response_cache with 0 records
+2026-03-29 22:34:50,596 - lightrag - INFO - [] Process 94982 doc status load doc_status with 0 records
+2026-03-29 22:34:50,598 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-29 22:35:02,516 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 22:35:02,517 - lightrag - INFO - [] Process 95288 KV load full_docs with 0 records
+2026-03-29 22:35:02,517 - lightrag - INFO - [] Process 95288 KV load text_chunks with 0 records
+2026-03-29 22:35:02,518 - lightrag - INFO - [] Process 95288 KV load full_entities with 0 records
+2026-03-29 22:35:02,518 - lightrag - INFO - [] Process 95288 KV load full_relations with 0 records
+2026-03-29 22:35:02,519 - lightrag - INFO - [] Process 95288 KV load entity_chunks with 0 records
+2026-03-29 22:35:02,519 - lightrag - INFO - [] Process 95288 KV load relation_chunks with 0 records
+2026-03-29 22:35:02,520 - lightrag - INFO - [] Process 95288 KV load llm_response_cache with 0 records
+2026-03-29 22:35:02,520 - lightrag - INFO - [] Process 95288 doc status load doc_status with 0 records
+2026-03-29 22:35:21,485 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 22:35:21,486 - lightrag - INFO - [] Process 95688 KV load full_docs with 0 records
+2026-03-29 22:35:21,486 - lightrag - INFO - [] Process 95688 KV load text_chunks with 0 records
+2026-03-29 22:35:21,486 - lightrag - INFO - [] Process 95688 KV load full_entities with 0 records
+2026-03-29 22:35:21,486 - lightrag - INFO - [] Process 95688 KV load full_relations with 0 records
+2026-03-29 22:35:21,486 - lightrag - INFO - [] Process 95688 KV load entity_chunks with 0 records
+2026-03-29 22:35:21,487 - lightrag - INFO - [] Process 95688 KV load relation_chunks with 0 records
+2026-03-29 22:35:21,487 - lightrag - INFO - [] Process 95688 KV load llm_response_cache with 0 records
+2026-03-29 22:35:21,487 - lightrag - INFO - [] Process 95688 doc status load doc_status with 0 records
+2026-03-29 22:35:21,488 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-29 22:36:38,346 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 22:36:38,347 - lightrag - INFO - [] Process 96165 KV load full_docs with 0 records
+2026-03-29 22:36:38,347 - lightrag - INFO - [] Process 96165 KV load text_chunks with 0 records
+2026-03-29 22:36:38,347 - lightrag - INFO - [] Process 96165 KV load full_entities with 0 records
+2026-03-29 22:36:38,347 - lightrag - INFO - [] Process 96165 KV load full_relations with 0 records
+2026-03-29 22:36:38,347 - lightrag - INFO - [] Process 96165 KV load entity_chunks with 0 records
+2026-03-29 22:36:38,347 - lightrag - INFO - [] Process 96165 KV load relation_chunks with 0 records
+2026-03-29 22:36:38,347 - lightrag - INFO - [] Process 96165 KV load llm_response_cache with 0 records
+2026-03-29 22:36:38,348 - lightrag - INFO - [] Process 96165 doc status load doc_status with 0 records
+2026-03-29 22:36:38,349 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-29 22:36:58,064 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 22:36:58,065 - lightrag - INFO - [] Process 96278 KV load full_docs with 0 records
+2026-03-29 22:36:58,065 - lightrag - INFO - [] Process 96278 KV load text_chunks with 0 records
+2026-03-29 22:36:58,065 - lightrag - INFO - [] Process 96278 KV load full_entities with 0 records
+2026-03-29 22:36:58,065 - lightrag - INFO - [] Process 96278 KV load full_relations with 0 records
+2026-03-29 22:36:58,066 - lightrag - INFO - [] Process 96278 KV load entity_chunks with 0 records
+2026-03-29 22:36:58,066 - lightrag - INFO - [] Process 96278 KV load relation_chunks with 0 records
+2026-03-29 22:36:58,066 - lightrag - INFO - [] Process 96278 KV load llm_response_cache with 0 records
+2026-03-29 22:36:58,066 - lightrag - INFO - [] Process 96278 doc status load doc_status with 0 records
+2026-03-29 22:44:02,367 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-29 22:44:25,372 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 22:44:25,373 - lightrag - INFO - [] Process 96910 KV load full_docs with 0 records
+2026-03-29 22:44:25,373 - lightrag - INFO - [] Process 96910 KV load text_chunks with 0 records
+2026-03-29 22:44:25,373 - lightrag - INFO - [] Process 96910 KV load full_entities with 0 records
+2026-03-29 22:44:25,373 - lightrag - INFO - [] Process 96910 KV load full_relations with 0 records
+2026-03-29 22:44:25,373 - lightrag - INFO - [] Process 96910 KV load entity_chunks with 0 records
+2026-03-29 22:44:25,373 - lightrag - INFO - [] Process 96910 KV load relation_chunks with 0 records
+2026-03-29 22:44:25,374 - lightrag - INFO - [] Process 96910 KV load llm_response_cache with 0 records
+2026-03-29 22:44:25,374 - lightrag - INFO - [] Process 96910 doc status load doc_status with 0 records
+2026-03-29 23:02:27,947 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 23:02:27,947 - lightrag - INFO - [] Process 98385 KV load full_docs with 0 records
+2026-03-29 23:02:27,948 - lightrag - INFO - [] Process 98385 KV load text_chunks with 0 records
+2026-03-29 23:02:27,948 - lightrag - INFO - [] Process 98385 KV load full_entities with 0 records
+2026-03-29 23:02:27,948 - lightrag - INFO - [] Process 98385 KV load full_relations with 0 records
+2026-03-29 23:02:27,948 - lightrag - INFO - [] Process 98385 KV load entity_chunks with 0 records
+2026-03-29 23:02:27,948 - lightrag - INFO - [] Process 98385 KV load relation_chunks with 0 records
+2026-03-29 23:02:27,948 - lightrag - INFO - [] Process 98385 KV load llm_response_cache with 0 records
+2026-03-29 23:02:27,948 - lightrag - INFO - [] Process 98385 doc status load doc_status with 0 records
+2026-03-29 23:03:24,496 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 23:03:24,497 - lightrag - INFO - [] Process 98965 KV load full_docs with 0 records
+2026-03-29 23:03:24,497 - lightrag - INFO - [] Process 98965 KV load text_chunks with 0 records
+2026-03-29 23:03:24,497 - lightrag - INFO - [] Process 98965 KV load full_entities with 0 records
+2026-03-29 23:03:24,497 - lightrag - INFO - [] Process 98965 KV load full_relations with 0 records
+2026-03-29 23:03:24,497 - lightrag - INFO - [] Process 98965 KV load entity_chunks with 0 records
+2026-03-29 23:03:24,497 - lightrag - INFO - [] Process 98965 KV load relation_chunks with 0 records
+2026-03-29 23:03:24,497 - lightrag - INFO - [] Process 98965 KV load llm_response_cache with 0 records
+2026-03-29 23:03:24,498 - lightrag - INFO - [] Process 98965 doc status load doc_status with 0 records
+2026-03-29 23:03:24,500 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:03:24,500 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:03:24,500 - lightrag - INFO - Processing d-id: 01_ai_overview
+2026-03-29 23:03:24,879 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-29 23:03:26,090 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-29 23:03:30,019 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 23:03:30,019 - lightrag - INFO - [] Process 99229 KV load full_docs with 1 records
+2026-03-29 23:03:30,020 - lightrag - INFO - [] Process 99229 KV load text_chunks with 0 records
+2026-03-29 23:03:30,020 - lightrag - INFO - [] Process 99229 KV load full_entities with 0 records
+2026-03-29 23:03:30,020 - lightrag - INFO - [] Process 99229 KV load full_relations with 0 records
+2026-03-29 23:03:30,020 - lightrag - INFO - [] Process 99229 KV load entity_chunks with 0 records
+2026-03-29 23:03:30,020 - lightrag - INFO - [] Process 99229 KV load relation_chunks with 0 records
+2026-03-29 23:03:30,020 - lightrag - INFO - [] Process 99229 KV load llm_response_cache with 0 records
+2026-03-29 23:03:30,020 - lightrag - INFO - [] Process 99229 doc status load doc_status with 1 records
+2026-03-29 23:03:30,022 - lightrag - WARNING - Duplicate document detected: 01_ai_overview (./data/sample_docs/01_ai_overview.txt)
+2026-03-29 23:03:30,022 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260329_230330_52be7a11
+2026-03-29 23:03:30,022 - lightrag - WARNING - No new unique documents were found.
+2026-03-29 23:03:30,023 - lightrag - INFO - Preserving 1 failed document entries for manual review
+2026-03-29 23:03:30,023 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:03:30,023 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:03:30,023 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:03:30,023 - lightrag - INFO - Processing d-id: 01_ai_overview
+2026-03-29 23:03:30,075 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-29 23:03:30,556 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-29 23:03:38,452 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-29 23:03:38,453 - lightrag - INFO - [] Process 99696 KV load full_docs with 1 records
+2026-03-29 23:03:38,453 - lightrag - INFO - [] Process 99696 KV load text_chunks with 0 records
+2026-03-29 23:03:38,453 - lightrag - INFO - [] Process 99696 KV load full_entities with 0 records
+2026-03-29 23:03:38,453 - lightrag - INFO - [] Process 99696 KV load full_relations with 0 records
+2026-03-29 23:03:38,453 - lightrag - INFO - [] Process 99696 KV load entity_chunks with 0 records
+2026-03-29 23:03:38,453 - lightrag - INFO - [] Process 99696 KV load relation_chunks with 0 records
+2026-03-29 23:03:38,453 - lightrag - INFO - [] Process 99696 KV load llm_response_cache with 0 records
+2026-03-29 23:03:38,454 - lightrag - INFO - [] Process 99696 doc status load doc_status with 2 records
+2026-03-29 23:03:38,454 - lightrag - WARNING - Duplicate document detected: 01_ai_overview (./data/sample_docs/01_ai_overview.txt)
+2026-03-29 23:03:38,455 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260329_230338_5c0c67f2
+2026-03-29 23:03:38,455 - lightrag - WARNING - No new unique documents were found.
+2026-03-29 23:03:38,455 - lightrag - INFO - Preserving 2 failed document entries for manual review
+2026-03-29 23:03:38,456 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:03:38,456 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:03:38,456 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:03:38,456 - lightrag - INFO - Processing d-id: 01_ai_overview
+2026-03-29 23:03:38,463 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-29 23:03:38,986 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-29 23:05:18,605 - lightrag - INFO -  == LLM cache == saving: default:extract:fa38280952e0793f53658890bb30cb9b
+2026-03-29 23:06:55,916 - lightrag - INFO -  == LLM cache == saving: default:extract:fa38280952e0793f53658890bb30cb9b
+2026-03-29 23:07:40,285 - lightrag - INFO -  == LLM cache == saving: default:extract:fa38280952e0793f53658890bb30cb9b
+2026-03-29 23:07:40,287 - lightrag - WARNING - chunk-db99ef6a9ce577bc187f72ba1a227bf9: Complete delimiter can not be found in extraction result
+2026-03-29 23:08:35,822 - lightrag - INFO -  == LLM cache == saving: default:extract:82c49f7bc07a6e11ed0f09fbedd9685d
+2026-03-29 23:08:35,824 - lightrag - WARNING - chunk-db99ef6a9ce577bc187f72ba1a227bf9: LLM output format error; found 4/5 fields on RELATION `Retrieval-Augmented Generation`~`knowledge retrieval, relationship`
+2026-03-29 23:08:35,824 - lightrag - WARNING - chunk-db99ef6a9ce577bc187f72ba1a227bf9: LLM output format error; found 4/5 fields on RELATION `Knowledge Graphs`~`data representation, relationship`
+2026-03-29 23:08:35,824 - lightrag - WARNING - chunk-db99ef6a9ce577bc187f72ba1a227bf9: LLM output format error; found 4/5 fields on RELATION `AI Ethics and Safety`~`concerned field, relationship`
+2026-03-29 23:08:35,825 - lightrag - INFO - Chunk 1 of 1 extracted 16 Ent + 3 Rel chunk-db99ef6a9ce577bc187f72ba1a227bf9
+2026-03-29 23:08:35,827 - lightrag - INFO - Merging stage 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:08:35,827 - lightrag - INFO - Phase 1: Processing 16 entities from 01_ai_overview (async: 8)
+2026-03-29 23:08:38,432 - lightrag - INFO - Phase 2: Processing 3 relations from 01_ai_overview (async: 8)
+2026-03-29 23:08:38,895 - lightrag - INFO - Phase 3: Updating final 16(16+0) entities and  3 relations from 01_ai_overview
+2026-03-29 23:08:38,896 - lightrag - INFO - Completed merging: 16 entities, 0 extra entities, 3 relations
+2026-03-29 23:08:38,904 - lightrag - INFO - [] Writing graph with 16 nodes, 3 edges
+2026-03-29 23:08:38,908 - lightrag - INFO - In memory DB persist to disk
+2026-03-29 23:08:38,908 - lightrag - INFO - Completed processing file 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:08:38,908 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-29 23:08:38,912 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:08:38,912 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:08:38,912 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:09:44,171 - lightrag - INFO -  == LLM cache == saving: default:extract:4c2e49e5d71b64178b27305805c01e6a
+2026-03-29 23:09:44,174 - lightrag - INFO - Chunk 1 of 1 extracted 17 Ent + 10 Rel chunk-db99ef6a9ce577bc187f72ba1a227bf9
+2026-03-29 23:09:44,176 - lightrag - INFO - Merging stage 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:09:44,176 - lightrag - INFO - Phase 1: Processing 17 entities from 01_ai_overview (async: 8)
+2026-03-29 23:09:47,187 - lightrag - INFO - Phase 2: Processing 10 relations from 01_ai_overview (async: 8)
+2026-03-29 23:09:49,344 - lightrag - INFO - Phase 3: Updating final 20(17+3) entities and  10 relations from 01_ai_overview
+2026-03-29 23:09:49,345 - lightrag - INFO - Completed merging: 17 entities, 3 extra entities, 10 relations
+2026-03-29 23:09:49,356 - lightrag - INFO - [] Writing graph with 20 nodes, 10 edges
+2026-03-29 23:09:49,363 - lightrag - INFO - In memory DB persist to disk
+2026-03-29 23:09:49,363 - lightrag - INFO - Completed processing file 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:09:49,363 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-29 23:09:49,369 - lightrag - INFO - Preserving 1 failed document entries for manual review
+2026-03-29 23:09:49,369 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:09:49,369 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:09:49,370 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:11:03,087 - lightrag - INFO -  == LLM cache == saving: default:extract:e3d88c9cebe6814b6a1601ace00af4ef
+2026-03-29 23:11:03,090 - lightrag - INFO - Chunk 1 of 1 extracted 19 Ent + 8 Rel chunk-db99ef6a9ce577bc187f72ba1a227bf9
+2026-03-29 23:11:03,092 - lightrag - INFO - Merging stage 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:11:03,092 - lightrag - INFO - Phase 1: Processing 19 entities from 01_ai_overview (async: 8)
+2026-03-29 23:11:04,995 - lightrag - INFO - Phase 2: Processing 8 relations from 01_ai_overview (async: 8)
+2026-03-29 23:11:06,092 - lightrag - INFO - Phase 3: Updating final 20(19+1) entities and  8 relations from 01_ai_overview
+2026-03-29 23:11:06,092 - lightrag - INFO - Completed merging: 19 entities, 1 extra entities, 8 relations
+2026-03-29 23:11:06,102 - lightrag - INFO - [] Writing graph with 20 nodes, 8 edges
+2026-03-29 23:11:06,107 - lightrag - INFO - In memory DB persist to disk
+2026-03-29 23:11:06,107 - lightrag - INFO - Completed processing file 1/1: ./data/sample_docs/01_ai_overview.txt
+2026-03-29 23:11:06,107 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-29 23:11:06,110 - lightrag - INFO - Preserving 2 failed document entries for manual review
+2026-03-29 23:11:06,110 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:11:06,110 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:11:06,110 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:11:52,172 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 20 nodes, 8 edges
+2026-03-29 23:11:52,207 - lightrag - INFO - [] Process 1275 KV load full_docs with 2 records
+2026-03-29 23:11:52,217 - lightrag - INFO - [] Process 1275 KV load text_chunks with 1 records
+2026-03-29 23:11:52,220 - lightrag - INFO - [] Process 1275 KV load full_entities with 1 records
+2026-03-29 23:11:52,222 - lightrag - INFO - [] Process 1275 KV load full_relations with 1 records
+2026-03-29 23:11:52,224 - lightrag - INFO - [] Process 1275 KV load entity_chunks with 20 records
+2026-03-29 23:11:52,226 - lightrag - INFO - [] Process 1275 KV load relation_chunks with 8 records
+2026-03-29 23:11:52,228 - lightrag - INFO - [] Process 1275 KV load llm_response_cache with 2 records
+2026-03-29 23:11:52,234 - lightrag - INFO - [] Process 1275 doc status load doc_status with 4 records
+2026-03-29 23:11:52,239 - lightrag - WARNING - Duplicate document detected: 01_ai_overview (./data/sample_docs/01_ai_overview.txt)
+2026-03-29 23:11:52,243 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260329_231152_d8393e5a
+2026-03-29 23:11:52,243 - lightrag - WARNING - No new unique documents were found.
+2026-03-29 23:11:52,253 - lightrag - INFO - Preserving 3 failed document entries for manual review
+2026-03-29 23:11:52,256 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:11:52,258 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:11:52,259 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:11:52,260 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:11:52,409 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-29 23:11:53,892 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-29 23:13:29,821 - lightrag - INFO -  == LLM cache == saving: default:extract:b28bff483982c6cc6bb27d423294494e
+2026-03-29 23:13:29,826 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `Machine Learning`~`Artificial Intelligence`
+2026-03-29 23:13:29,826 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `Alan Turing`~`Arthur Samuel`
+2026-03-29 23:13:29,826 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `Supervised Learning`~`Unsupervised Learning`
+2026-03-29 23:13:29,826 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `Reinforcement Learning`~`Semi-supervised Learning`
+2026-03-29 23:13:29,826 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `Artificial Neural Networks`~`Convolutional Neural Networks`
+2026-03-29 23:13:29,826 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `Transformer Architecture`~`NLP`
+2026-03-29 23:13:29,827 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `TensorFlow`~`Keras`
+2026-03-29 23:13:29,827 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `PyTorch`~`Scikit-learn`
+2026-03-29 23:13:29,827 - lightrag - WARNING - chunk-e6624ae93b93cd37172add53233fb38a: LLM output format error; found 4/5 fields on RELATION `Hugging Face Transformers`~`MLOps`
+2026-03-29 23:15:03,843 - lightrag - INFO -  == LLM cache == saving: default:extract:b28bff483982c6cc6bb27d423294494e
+2026-03-29 23:16:23,022 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 20 nodes, 8 edges
+2026-03-29 23:16:23,025 - lightrag - INFO - [] Process 1829 KV load full_docs with 2 records
+2026-03-29 23:16:23,025 - lightrag - INFO - [] Process 1829 KV load text_chunks with 1 records
+2026-03-29 23:16:23,026 - lightrag - INFO - [] Process 1829 KV load full_entities with 1 records
+2026-03-29 23:16:23,026 - lightrag - INFO - [] Process 1829 KV load full_relations with 1 records
+2026-03-29 23:16:23,026 - lightrag - INFO - [] Process 1829 KV load entity_chunks with 20 records
+2026-03-29 23:16:23,026 - lightrag - INFO - [] Process 1829 KV load relation_chunks with 8 records
+2026-03-29 23:16:23,027 - lightrag - INFO - [] Process 1829 KV load llm_response_cache with 2 records
+2026-03-29 23:16:23,027 - lightrag - INFO - [] Process 1829 doc status load doc_status with 5 records
+2026-03-29 23:16:23,028 - lightrag - WARNING - Duplicate document detected: 01_ai_overview (./data/sample_docs/01_ai_overview.txt)
+2026-03-29 23:16:23,028 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260329_231623_dc1348db
+2026-03-29 23:16:23,028 - lightrag - WARNING - No new unique documents were found.
+2026-03-29 23:16:23,029 - lightrag - INFO - Preserving 4 failed document entries for manual review
+2026-03-29 23:16:23,030 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:16:23,030 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:16:23,030 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:16:23,030 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:16:23,040 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-29 23:16:23,876 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-29 23:16:32,913 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 20 nodes, 8 edges
+2026-03-29 23:16:32,915 - lightrag - INFO - [] Process 2126 KV load full_docs with 2 records
+2026-03-29 23:16:32,915 - lightrag - INFO - [] Process 2126 KV load text_chunks with 1 records
+2026-03-29 23:16:32,916 - lightrag - INFO - [] Process 2126 KV load full_entities with 1 records
+2026-03-29 23:16:32,916 - lightrag - INFO - [] Process 2126 KV load full_relations with 1 records
+2026-03-29 23:16:32,916 - lightrag - INFO - [] Process 2126 KV load entity_chunks with 20 records
+2026-03-29 23:16:32,916 - lightrag - INFO - [] Process 2126 KV load relation_chunks with 8 records
+2026-03-29 23:16:32,917 - lightrag - INFO - [] Process 2126 KV load llm_response_cache with 2 records
+2026-03-29 23:16:32,917 - lightrag - INFO - [] Process 2126 doc status load doc_status with 6 records
+2026-03-29 23:16:32,918 - lightrag - WARNING - Duplicate document detected: 01_ai_overview (./data/sample_docs/01_ai_overview.txt)
+2026-03-29 23:16:32,918 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260329_231632_e94cdb69
+2026-03-29 23:16:32,918 - lightrag - WARNING - No new unique documents were found.
+2026-03-29 23:16:32,919 - lightrag - INFO - Preserving 5 failed document entries for manual review
+2026-03-29 23:16:32,920 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:16:32,920 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:16:32,920 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:16:32,920 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:16:32,929 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-29 23:16:33,572 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-29 23:17:06,978 - lightrag - WARNING - LLM func: Worker timeout for task 4578127984_334164.6166135 after 360s
+2026-03-29 23:17:06,985 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-29 23:17:07,013 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-29 23:17:07,014 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:17:07,017 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-29 23:17:07,023 - lightrag - INFO - Preserving 2 failed document entries for manual review
+2026-03-29 23:17:07,025 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:17:07,025 - lightrag - INFO - Processing 2 document(s)
+2026-03-29 23:17:07,025 - lightrag - INFO - Extracting stage 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:17:07,025 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:17:07,025 - lightrag - INFO - Extracting stage 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-29 23:17:07,025 - lightrag - INFO - Processing d-id: 03_rag_and_knowledge_graphs
+2026-03-29 23:18:02,677 - lightrag - WARNING - LLM func: Worker timeout for task 4599958672_334211.539895291 after 360s
+2026-03-29 23:18:03,129 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-29 23:18:05,657 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-29 23:18:05,658 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:18:05,809 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-29 23:18:05,845 - lightrag - WARNING - Duplicate document detected: 02_machine_learning (./data/sample_docs/02_machine_learning.txt)
+2026-03-29 23:18:05,881 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260329_231805_28b25b08
+2026-03-29 23:18:05,882 - lightrag - WARNING - No new unique documents were found.
+2026-03-29 23:18:05,921 - lightrag - INFO - Preserving 4 failed document entries for manual review
+2026-03-29 23:18:05,924 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:18:05,925 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:18:05,926 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:18:05,926 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:31:43,446 - lightrag - INFO -  == LLM cache == saving: default:extract:6307a92248289ffb6e31c27418ec13c0
+2026-03-29 23:31:43,450 - lightrag - INFO - Chunk 1 of 1 extracted 23 Ent + 0 Rel chunk-e6624ae93b93cd37172add53233fb38a
+2026-03-29 23:31:43,454 - lightrag - INFO - Merging stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:31:43,455 - lightrag - INFO - Phase 1: Processing 23 entities from 02_machine_learning (async: 8)
+2026-03-29 23:31:43,458 - lightrag - INFO - Merged: `Machine Learning` | 1+1
+2026-03-29 23:31:43,506 - lightrag - INFO - Merged: `Reinforcement Learning` | 1+1
+2026-03-29 23:31:45,537 - lightrag - INFO - Phase 2: Processing 0 relations from 02_machine_learning (async: 8)
+2026-03-29 23:31:45,537 - lightrag - INFO - Phase 3: Updating final 23(23+0) entities and  0 relations from 02_machine_learning
+2026-03-29 23:31:45,538 - lightrag - INFO - Completed merging: 23 entities, 0 extra entities, 0 relations
+2026-03-29 23:31:45,553 - lightrag - INFO - [] Writing graph with 37 nodes, 3 edges
+2026-03-29 23:31:45,559 - lightrag - INFO - In memory DB persist to disk
+2026-03-29 23:31:45,559 - lightrag - INFO - Completed processing file 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:31:45,560 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-29 23:31:45,563 - lightrag - INFO - Processing 1 document(s)
+2026-03-29 23:31:45,563 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-29 23:31:45,563 - lightrag - INFO - Processing d-id: 03_rag_and_knowledge_graphs
+2026-03-29 23:50:38,581 - lightrag - WARNING - LLM func: Worker timeout for task 4613754672_334401.519656291 after 360s
+2026-03-29 23:50:38,584 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-29 23:50:38,623 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2938, in _process_single_content
+    glean_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-29 23:50:38,623 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:50:38,630 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-29 23:50:38,640 - lightrag - INFO - Preserving 1 failed document entries for manual review
+2026-03-29 23:50:38,643 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-29 23:50:38,644 - lightrag - INFO - Processing 2 document(s)
+2026-03-29 23:50:38,644 - lightrag - INFO - Extracting stage 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-29 23:50:38,644 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-29 23:50:38,644 - lightrag - INFO - Extracting stage 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-29 23:50:38,644 - lightrag - INFO - Processing d-id: 03_rag_and_knowledge_graphs
+2026-03-30 00:15:51,934 - lightrag - WARNING - LLM func: Worker timeout for task 4561161360_334481.527406666 after 360s
+2026-03-30 00:15:51,937 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 00:15:51,949 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 00:15:51,950 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 00:15:51,955 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 00:15:51,957 - lightrag - WARNING - Duplicate document detected: 02_machine_learning (./data/sample_docs/02_machine_learning.txt)
+2026-03-30 00:15:51,958 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260330_001551_57c3c0c0
+2026-03-30 00:15:51,958 - lightrag - WARNING - No new unique documents were found.
+2026-03-30 00:15:51,960 - lightrag - INFO - Preserving 5 failed document entries for manual review
+2026-03-30 00:15:51,961 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-30 00:15:51,961 - lightrag - INFO - Processing 1 document(s)
+2026-03-30 00:15:51,962 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 00:15:51,962 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-30 00:16:01,624 - lightrag - WARNING - LLM func: Worker timeout for task 4554837136_334491.223608875 after 360s
+2026-03-30 00:16:01,627 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 00:16:01,639 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 00:16:01,640 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 00:16:01,645 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 00:16:01,647 - lightrag - WARNING - Duplicate document detected: 02_machine_learning (./data/sample_docs/02_machine_learning.txt)
+2026-03-30 00:16:01,649 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260330_001601_abf7a97d
+2026-03-30 00:16:01,649 - lightrag - WARNING - No new unique documents were found.
+2026-03-30 00:16:01,651 - lightrag - INFO - Preserving 6 failed document entries for manual review
+2026-03-30 00:16:01,652 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-30 00:16:01,653 - lightrag - INFO - Processing 1 document(s)
+2026-03-30 00:16:01,653 - lightrag - INFO - Extracting stage 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 00:16:01,653 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-30 00:24:58,752 - lightrag - WARNING - LLM func: Worker timeout for task 4546954640_334525.529108375 after 360s
+2026-03-30 00:24:58,755 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 00:24:58,760 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 00:24:58,760 - lightrag - ERROR - Failed to extract document 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 00:24:59,512 - lightrag - WARNING - LLM func: Worker timeout for task 4546967184_334526.296420458 after 360s
+2026-03-30 00:24:59,514 - lightrag - ERROR - Failed to extract entities and relationships: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+2026-03-30 00:24:59,518 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+2026-03-30 00:24:59,519 - lightrag - ERROR - Failed to extract document 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 00:24:59,523 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 00:24:59,553 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 00:24:59,554 - lightrag - WARNING - LLM func: Worker timeout for task 4559094512_334526.311175708 after 360s
+2026-03-30 00:51:50,802 - lightrag - WARNING - LLM func: Worker timeout for task 4616796240_334579.593315833 after 360s
+2026-03-30 00:51:50,811 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 00:51:50,874 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 00:51:50,875 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 00:51:50,907 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 00:51:50,929 - lightrag - INFO - Preserving 4 failed document entries for manual review
+2026-03-30 00:51:50,936 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-30 00:51:50,938 - lightrag - INFO - Processing 2 document(s)
+2026-03-30 00:51:50,941 - lightrag - INFO - Extracting stage 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 00:51:50,941 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-30 00:51:50,942 - lightrag - INFO - Extracting stage 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 00:51:50,942 - lightrag - INFO - Processing d-id: 03_rag_and_knowledge_graphs
+2026-03-30 01:01:14,817 - lightrag - WARNING - LLM func: Worker timeout for task 4609630384_334644.152192 after 360s
+2026-03-30 01:01:14,820 - lightrag - ERROR - Failed to extract entities and relationships: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+2026-03-30 01:01:14,848 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+2026-03-30 01:01:14,850 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 01:01:14,854 - lightrag - WARNING - LLM func: Worker timeout for task 4609631952_334644.200484041 after 360s
+2026-03-30 01:01:14,857 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 01:01:14,894 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 01:27:34,064 - lightrag - WARNING - LLM func: Worker timeout for task 4582868816_334762.459830125 after 360s
+2026-03-30 01:27:34,089 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 01:27:34,190 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2938, in _process_single_content
+    glean_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 01:27:34,193 - lightrag - ERROR - Failed to extract document 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 01:27:34,688 - lightrag - WARNING - LLM func: Worker timeout for task 4582867248_334763.1408035 after 360s
+2026-03-30 01:27:34,694 - lightrag - ERROR - Failed to extract entities and relationships: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+2026-03-30 01:27:34,715 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+2026-03-30 01:27:34,717 - lightrag - ERROR - Failed to extract document 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 01:27:34,845 - lightrag - WARNING - LLM func: Worker timeout for task 4582871728_334763.159793541 after 360s
+2026-03-30 01:27:34,870 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 01:27:35,034 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 01:45:51,355 - lightrag - WARNING - LLM func: Worker timeout for task 4578015312_334843.856563333 after 360s
+2026-03-30 01:45:51,357 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 01:45:51,361 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 01:45:51,361 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 01:45:51,365 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 01:45:51,369 - lightrag - INFO - Preserving 5 failed document entries for manual review
+2026-03-30 01:45:51,370 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-30 01:45:51,370 - lightrag - INFO - Processing 2 document(s)
+2026-03-30 01:45:51,370 - lightrag - INFO - Extracting stage 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 01:45:51,371 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-30 01:45:51,371 - lightrag - INFO - Extracting stage 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 01:45:51,371 - lightrag - INFO - Processing d-id: 03_rag_and_knowledge_graphs
+2026-03-30 01:54:42,870 - lightrag - WARNING - LLM func: Worker timeout for task 4571740464_334853.502636083 after 360s
+2026-03-30 01:54:42,872 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 01:54:42,874 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 01:54:42,875 - lightrag - ERROR - Failed to extract document 1/1: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 01:54:42,878 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 01:54:42,881 - lightrag - INFO - Preserving 6 failed document entries for manual review
+2026-03-30 01:54:42,882 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-03-30 01:54:42,882 - lightrag - INFO - Processing 2 document(s)
+2026-03-30 01:54:42,882 - lightrag - INFO - Extracting stage 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 01:54:42,882 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-30 01:54:42,882 - lightrag - INFO - Extracting stage 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 01:54:42,882 - lightrag - INFO - Processing d-id: 03_rag_and_knowledge_graphs
+2026-03-30 02:13:06,563 - lightrag - WARNING - LLM func: Worker timeout for task 4597370448_334947.07765925 after 360s
+2026-03-30 02:13:06,566 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 02:13:06,570 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 02:13:06,570 - lightrag - ERROR - Failed to extract document 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 02:13:09,818 - lightrag - WARNING - LLM func: Worker timeout for task 4597371568_334950.338639708 after 360s
+2026-03-30 02:13:09,819 - lightrag - ERROR - Failed to extract entities and relationships: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+2026-03-30 02:13:09,822 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+2026-03-30 02:13:09,822 - lightrag - ERROR - Failed to extract document 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 02:13:09,826 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 02:13:09,836 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 03:16:42,329 - lightrag - INFO -  == LLM cache == saving: default:extract:cf169eb610602f6f74ed1bf733bc11d5
+2026-03-30 03:25:37,831 - lightrag - INFO -  == LLM cache == saving: default:extract:aacba438b2b4e8539ad41096b12a4192
+2026-03-30 03:25:46,437 - lightrag - WARNING - LLM func: Worker timeout for task 4558573136_335207.006087375 after 360s
+2026-03-30 03:25:46,440 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 03:25:46,445 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 03:25:46,445 - lightrag - ERROR - Failed to extract document 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 03:25:53,698 - lightrag - WARNING - LLM func: Worker timeout for task 4552281680_335214.265279 after 360s
+2026-03-30 03:25:53,699 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+2026-03-30 03:25:53,701 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/1]: chunk-e6624ae93b93cd37172add53233fb38a: LLM func: Worker execution timeout after 360s
+
+2026-03-30 03:25:53,701 - lightrag - ERROR - Failed to extract document 1/2: ./data/sample_docs/02_machine_learning.txt
+2026-03-30 03:33:30,227 - lightrag - WARNING - LLM func: Worker timeout for task 4552282800_335214.944985583 after 360s
+2026-03-30 03:33:30,227 - lightrag - ERROR - Failed to extract entities and relationships: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+2026-03-30 03:33:30,228 - lightrag - ERROR - Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1017, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+lightrag.utils.WorkerTimeoutError: Worker execution timeout after 360s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3031, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 2892, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 2030, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+        safe_user_prompt, system_prompt=safe_system_prompt, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/utils.py", line 1043, in wait_func
+    raise TimeoutError(f"{queue_name}: {str(e)}")
+TimeoutError: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3035, in _process_with_semaphore
+    raise prefixed_exception from e
+TimeoutError: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2057, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2353, in _process_extract_entities
+    raise e
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/lightrag.py", line 2338, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/Users/levanhuan/Developers/lab/LightRag-learning/.venv/lib/python3.14/site-packages/lightrag/operate.py", line 3077, in extract_entities
+    raise prefixed_exception from first_exception
+TimeoutError: C[1/2]: chunk-76b577f520cfc227820f72cbe4a51de5: LLM func: Worker execution timeout after 360s
+
+2026-03-30 03:33:30,229 - lightrag - ERROR - Failed to extract document 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 03:33:30,231 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 03:33:30,236 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 04:00:45,861 - lightrag - INFO -  == LLM cache == saving: default:extract:f89fb980e42c5d8d998c624803075214
+2026-03-30 04:00:45,863 - lightrag - INFO - Chunk 1 of 2 extracted 23 Ent + 6 Rel chunk-76b577f520cfc227820f72cbe4a51de5
+2026-03-30 04:01:19,974 - lightrag - INFO -  == LLM cache == saving: default:extract:25fa4ff1be877e757a3d2c1cc5adc0d7
+2026-03-30 04:01:19,977 - lightrag - WARNING - chunk-ca969e9b7c5df7881df7f41317116fbf: LLM output format error; found 5/4 fields on ENTITY `null` @ `null`
+2026-03-30 04:01:19,978 - lightrag - INFO - Chunk 2 of 2 extracted 2 Ent + 2 Rel chunk-ca969e9b7c5df7881df7f41317116fbf
+2026-03-30 04:01:19,979 - lightrag - INFO - Merging stage 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 04:01:19,979 - lightrag - INFO - Phase 1: Processing 25 entities from 03_rag_and_knowledge_graphs (async: 8)
+2026-03-30 04:01:21,240 - lightrag - INFO - Phase 2: Processing 8 relations from 03_rag_and_knowledge_graphs (async: 8)
+2026-03-30 04:01:21,757 - lightrag - INFO - Phase 3: Updating final 26(25+1) entities and  8 relations from 03_rag_and_knowledge_graphs
+2026-03-30 04:01:21,758 - lightrag - INFO - Completed merging: 25 entities, 1 extra entities, 8 relations
+2026-03-30 04:01:21,779 - lightrag - INFO - [] Writing graph with 46 nodes, 16 edges
+2026-03-30 04:01:21,789 - lightrag - INFO - In memory DB persist to disk
+2026-03-30 04:01:21,789 - lightrag - INFO - Completed processing file 2/2: ./data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 04:01:21,790 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 04:01:21,797 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 13:47:31,135 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-30 13:47:31,136 - lightrag - INFO - [] Process 6230 KV load full_docs with 0 records
+2026-03-30 13:47:31,136 - lightrag - INFO - [] Process 6230 KV load text_chunks with 0 records
+2026-03-30 13:47:31,136 - lightrag - INFO - [] Process 6230 KV load full_entities with 0 records
+2026-03-30 13:47:31,136 - lightrag - INFO - [] Process 6230 KV load full_relations with 0 records
+2026-03-30 13:47:31,136 - lightrag - INFO - [] Process 6230 KV load entity_chunks with 0 records
+2026-03-30 13:47:31,136 - lightrag - INFO - [] Process 6230 KV load relation_chunks with 0 records
+2026-03-30 13:47:31,136 - lightrag - INFO - [] Process 6230 KV load llm_response_cache with 0 records
+2026-03-30 13:47:31,137 - lightrag - INFO - [] Process 6230 doc status load doc_status with 0 records
+2026-03-30 13:47:31,139 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 13:47:51,845 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-30 13:47:51,845 - lightrag - INFO - [] Process 6938 KV load full_docs with 0 records
+2026-03-30 13:47:51,845 - lightrag - INFO - [] Process 6938 KV load text_chunks with 0 records
+2026-03-30 13:47:51,846 - lightrag - INFO - [] Process 6938 KV load full_entities with 0 records
+2026-03-30 13:47:51,846 - lightrag - INFO - [] Process 6938 KV load full_relations with 0 records
+2026-03-30 13:47:51,846 - lightrag - INFO - [] Process 6938 KV load entity_chunks with 0 records
+2026-03-30 13:47:51,846 - lightrag - INFO - [] Process 6938 KV load relation_chunks with 0 records
+2026-03-30 13:47:51,846 - lightrag - INFO - [] Process 6938 KV load llm_response_cache with 0 records
+2026-03-30 13:47:51,846 - lightrag - INFO - [] Process 6938 doc status load doc_status with 0 records
+2026-03-30 13:48:06,206 - lightrag - INFO - Processing 1 document(s)
+2026-03-30 13:48:06,206 - lightrag - INFO - Extracting stage 1/1: data/sample_docs/01_ai_overview.txt
+2026-03-30 13:48:06,206 - lightrag - INFO - Processing d-id: 01_ai_overview
+2026-03-30 13:48:06,216 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-30 13:48:06,992 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-30 13:48:19,691 - lightrag - WARNING - Duplicate document detected: 01_ai_overview (data/sample_docs/01_ai_overview.txt)
+2026-03-30 13:48:19,696 - lightrag - INFO - Created 1 duplicate document records with track_id: insert_20260330_134819_9080fc37
+2026-03-30 13:48:19,696 - lightrag - WARNING - No new unique documents were found.
+2026-03-30 13:48:19,696 - lightrag - INFO - Another process is already processing the document queue. Request queued.
+2026-03-30 13:48:19,706 - lightrag - INFO - Another process is already processing the document queue. Request queued.
+2026-03-30 13:48:19,714 - lightrag - INFO - Another process is already processing the document queue. Request queued.
+2026-03-30 13:49:00,180 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-30 13:49:00,181 - lightrag - INFO - [] Process 9213 KV load full_docs with 3 records
+2026-03-30 13:49:00,182 - lightrag - INFO - [] Process 9213 KV load text_chunks with 0 records
+2026-03-30 13:49:00,182 - lightrag - INFO - [] Process 9213 KV load full_entities with 0 records
+2026-03-30 13:49:00,182 - lightrag - INFO - [] Process 9213 KV load full_relations with 0 records
+2026-03-30 13:49:00,182 - lightrag - INFO - [] Process 9213 KV load entity_chunks with 0 records
+2026-03-30 13:49:00,182 - lightrag - INFO - [] Process 9213 KV load relation_chunks with 0 records
+2026-03-30 13:49:00,182 - lightrag - INFO - [] Process 9213 KV load llm_response_cache with 0 records
+2026-03-30 13:49:00,183 - lightrag - INFO - [] Process 9213 doc status load doc_status with 4 records
+2026-03-30 13:49:31,742 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-30 13:49:31,743 - lightrag - INFO - [] Process 9722 KV load full_docs with 3 records
+2026-03-30 13:49:31,743 - lightrag - INFO - [] Process 9722 KV load text_chunks with 0 records
+2026-03-30 13:49:31,743 - lightrag - INFO - [] Process 9722 KV load full_entities with 0 records
+2026-03-30 13:49:31,743 - lightrag - INFO - [] Process 9722 KV load full_relations with 0 records
+2026-03-30 13:49:31,743 - lightrag - INFO - [] Process 9722 KV load entity_chunks with 0 records
+2026-03-30 13:49:31,743 - lightrag - INFO - [] Process 9722 KV load relation_chunks with 0 records
+2026-03-30 13:49:31,744 - lightrag - INFO - [] Process 9722 KV load llm_response_cache with 0 records
+2026-03-30 13:49:31,744 - lightrag - INFO - [] Process 9722 doc status load doc_status with 4 records
+2026-03-30 13:52:52,371 - lightrag - INFO - [] Created new empty graph file: ./data/storage/graph_chunk_entity_relation.graphml
+2026-03-30 13:52:52,372 - lightrag - INFO - [] Process 11262 KV load full_docs with 0 records
+2026-03-30 13:52:52,372 - lightrag - INFO - [] Process 11262 KV load text_chunks with 0 records
+2026-03-30 13:52:52,373 - lightrag - INFO - [] Process 11262 KV load full_entities with 0 records
+2026-03-30 13:52:52,373 - lightrag - INFO - [] Process 11262 KV load full_relations with 0 records
+2026-03-30 13:52:52,373 - lightrag - INFO - [] Process 11262 KV load entity_chunks with 0 records
+2026-03-30 13:52:52,373 - lightrag - INFO - [] Process 11262 KV load relation_chunks with 0 records
+2026-03-30 13:52:52,373 - lightrag - INFO - [] Process 11262 KV load llm_response_cache with 0 records
+2026-03-30 13:52:52,373 - lightrag - INFO - [] Process 11262 doc status load doc_status with 0 records
+2026-03-30 13:53:15,902 - lightrag - INFO - Processing 1 document(s)
+2026-03-30 13:53:15,902 - lightrag - INFO - Extracting stage 1/1: data/sample_docs/01_ai_overview.txt
+2026-03-30 13:53:15,902 - lightrag - INFO - Processing d-id: 01_ai_overview
+2026-03-30 13:53:15,912 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-30 13:53:16,703 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-30 13:54:49,667 - lightrag - INFO -  == LLM cache == saving: default:extract:fa38280952e0793f53658890bb30cb9b
+2026-03-30 13:55:24,039 - lightrag - INFO -  == LLM cache == saving: default:extract:70293b075f819a6b1e709ced5bb3a7a0
+2026-03-30 13:55:24,042 - lightrag - WARNING - chunk-db99ef6a9ce577bc187f72ba1a227bf9: LLM output format error; found 7/5 fields on RELATION `John McCarthy`~`Marvin Minsky`
+2026-03-30 13:55:24,042 - lightrag - WARNING - chunk-db99ef6a9ce577bc187f72ba1a227bf9: LLM output format error; found 6/5 fields on RELATION `Sam Altman`~`Elon Musk`
+2026-03-30 13:55:24,043 - lightrag - WARNING - chunk-db99ef6a9ce577bc187f72ba1a227bf9: LLM output format error; found 4/5 fields on RELATION `Arthur Samuel`~`Machine Learning concept relationship, introduction of ML`
+2026-03-30 13:55:24,043 - lightrag - INFO - Chunk 1 of 1 extracted 15 Ent + 6 Rel chunk-db99ef6a9ce577bc187f72ba1a227bf9
+2026-03-30 13:55:24,044 - lightrag - INFO - Merging stage 1/1: data/sample_docs/01_ai_overview.txt
+2026-03-30 13:55:24,045 - lightrag - INFO - Phase 1: Processing 15 entities from 01_ai_overview (async: 8)
+2026-03-30 13:55:24,471 - lightrag - INFO - Phase 2: Processing 6 relations from 01_ai_overview (async: 8)
+2026-03-30 13:55:24,630 - lightrag - INFO - Phase 3: Updating final 15(15+0) entities and  6 relations from 01_ai_overview
+2026-03-30 13:55:24,631 - lightrag - INFO - Completed merging: 15 entities, 0 extra entities, 6 relations
+2026-03-30 13:55:24,636 - lightrag - INFO - [] Writing graph with 15 nodes, 6 edges
+2026-03-30 13:55:24,640 - lightrag - INFO - In memory DB persist to disk
+2026-03-30 13:55:24,641 - lightrag - INFO - Completed processing file 1/1: data/sample_docs/01_ai_overview.txt
+2026-03-30 13:55:24,641 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 13:55:24,652 - lightrag - INFO - Processing 1 document(s)
+2026-03-30 13:55:24,652 - lightrag - INFO - Extracting stage 1/1: data/sample_docs/02_machine_learning.txt
+2026-03-30 13:55:24,652 - lightrag - INFO - Processing d-id: 02_machine_learning
+2026-03-30 13:56:58,683 - lightrag - INFO -  == LLM cache == saving: default:extract:b28bff483982c6cc6bb27d423294494e
+2026-03-30 13:57:17,637 - lightrag - INFO -  == LLM cache == saving: default:extract:cd6965946e6be99e8cdd08e7ef4677fd
+2026-03-30 13:57:17,641 - lightrag - INFO - Chunk 1 of 1 extracted 23 Ent + 6 Rel chunk-e6624ae93b93cd37172add53233fb38a
+2026-03-30 13:57:17,642 - lightrag - INFO - Merging stage 1/1: data/sample_docs/02_machine_learning.txt
+2026-03-30 13:57:17,643 - lightrag - INFO - Phase 1: Processing 23 entities from 02_machine_learning (async: 8)
+2026-03-30 13:57:17,645 - lightrag - INFO - Merged: `Machine Learning` | 1+1
+2026-03-30 13:57:17,694 - lightrag - INFO - Merged: `Reinforcement Learning` | 1+1
+2026-03-30 13:57:18,164 - lightrag - INFO - Phase 2: Processing 6 relations from 02_machine_learning (async: 8)
+2026-03-30 13:57:18,284 - lightrag - INFO - Phase 3: Updating final 23(23+0) entities and  6 relations from 02_machine_learning
+2026-03-30 13:57:18,284 - lightrag - INFO - Completed merging: 23 entities, 0 extra entities, 6 relations
+2026-03-30 13:57:18,291 - lightrag - INFO - [] Writing graph with 36 nodes, 12 edges
+2026-03-30 13:57:18,293 - lightrag - INFO - In memory DB persist to disk
+2026-03-30 13:57:18,294 - lightrag - INFO - Completed processing file 1/1: data/sample_docs/02_machine_learning.txt
+2026-03-30 13:57:18,294 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 13:57:18,309 - lightrag - INFO - Processing 1 document(s)
+2026-03-30 13:57:18,309 - lightrag - INFO - Extracting stage 1/1: data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 13:57:18,309 - lightrag - INFO - Processing d-id: 03_rag_and_knowledge_graphs
+2026-03-30 13:59:10,580 - lightrag - INFO -  == LLM cache == saving: default:extract:cf169eb610602f6f74ed1bf733bc11d5
+2026-03-30 13:59:10,581 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: Complete delimiter can not be found in extraction result
+2026-03-30 13:59:10,584 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `RAG Systems`~`Retrieval-Augmented Generation`
+2026-03-30 13:59:10,584 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `Patrick Lewis`~`Facebook AI Research (FAIR)`
+2026-03-30 13:59:10,584 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `LightRAG`~`HKUDS`
+2026-03-30 13:59:10,584 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `Google's Knowledge Graph`~`Knowledge Base`
+2026-03-30 13:59:10,584 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `Wikidata`~`DBpedia`
+2026-03-30 13:59:10,585 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `Neo4j`~`NetworkX`
+2026-03-30 13:59:10,585 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `SpaCy`~`Stanford NLP`
+2026-03-30 13:59:10,585 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `FAISS`~`Ollama Platform`
+2026-03-30 13:59:10,585 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `LLaMA 3`~`Meta AI`
+2026-03-30 13:59:35,094 - lightrag - INFO -  == LLM cache == saving: default:extract:aacba438b2b4e8539ad41096b12a4192
+2026-03-30 14:00:39,723 - lightrag - INFO -  == LLM cache == saving: default:extract:90ef1a2dcd117c5d6bdefe5f5fbaafb1
+2026-03-30 14:00:39,725 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `RAG Systems`~`Retrieval-Augmented Generation`
+2026-03-30 14:00:39,725 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 4/5 fields on RELATION `Large Language Models`~`LLaMA 3`
+2026-03-30 14:00:39,725 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 2/5 fields on RELATION `RAG Systems Retriever-Augmented Generation framework hybrid AI`~`N/A`
+2026-03-30 14:00:39,725 - lightrag - WARNING - chunk-76b577f520cfc227820f72cbe4a51de5: LLM output format error; found 2/5 fields on RELATION `Large Language Models LLaMA 3 concept software`~`N/A`
+2026-03-30 14:00:39,725 - lightrag - INFO - Chunk 1 of 2 extracted 25 Ent + 2 Rel chunk-76b577f520cfc227820f72cbe4a51de5
+2026-03-30 14:00:50,602 - lightrag - INFO -  == LLM cache == saving: default:extract:5f78d136aee1e34ef3a536f10aa29de3
+2026-03-30 14:00:50,604 - lightrag - INFO - Chunk 2 of 2 extracted 2 Ent + 2 Rel chunk-ca969e9b7c5df7881df7f41317116fbf
+2026-03-30 14:00:50,605 - lightrag - INFO - Merging stage 1/1: data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 14:00:50,605 - lightrag - INFO - Phase 1: Processing 26 entities from 03_rag_and_knowledge_graphs (async: 8)
+2026-03-30 14:00:51,153 - lightrag - INFO - Phase 2: Processing 4 relations from 03_rag_and_knowledge_graphs (async: 8)
+2026-03-30 14:00:51,261 - lightrag - INFO - Phase 3: Updating final 27(26+1) entities and  4 relations from 03_rag_and_knowledge_graphs
+2026-03-30 14:00:51,261 - lightrag - INFO - Completed merging: 26 entities, 1 extra entities, 4 relations
+2026-03-30 14:00:51,269 - lightrag - INFO - [] Writing graph with 63 nodes, 16 edges
+2026-03-30 14:00:51,272 - lightrag - INFO - In memory DB persist to disk
+2026-03-30 14:00:51,272 - lightrag - INFO - Completed processing file 1/1: data/sample_docs/03_rag_and_knowledge_graphs.txt
+2026-03-30 14:00:51,273 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-03-30 14:01:41,382 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:6b4a6b2d6437f0cd78f699f769a11ebc
+2026-03-30 14:01:41,681 - lightrag - INFO - Query nodes: Retrieval-Augmented Generation, Natural Language Processing, Artificial Intelligence (top_k:60, cosine:0.2)
+2026-03-30 14:01:41,704 - lightrag - INFO - Local query: 60 entites, 16 relations
+2026-03-30 14:01:41,704 - lightrag - INFO - Query edges: LightRAG, Knowledge Graphs (top_k:60, cosine:0.2)
+2026-03-30 14:01:41,708 - lightrag - INFO - Global query: 25 entites, 16 relations
+2026-03-30 14:01:41,708 - lightrag - INFO - Raw search results: 61 entities, 16 relations, 0 vector chunks
+2026-03-30 14:01:41,714 - lightrag - INFO - After truncation: 61 entities, 16 relations
+2026-03-30 14:01:41,716 - lightrag - INFO - Selecting 4 from 4 entity-related chunks by vector similarity
+2026-03-30 14:01:41,716 - lightrag - INFO - Find no additional relations-related chunks from 16 relations
+2026-03-30 14:01:41,716 - lightrag - INFO - Round-robin merged chunks: 4 -> 4 (deduplicated 0)
+2026-03-30 14:01:41,721 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-03-30 14:01:41,724 - lightrag - INFO - Final context: 61 entities, 16 relations, 4 chunks
+2026-03-30 14:01:41,725 - lightrag - INFO - Final chunks S+F/O: E23/1 E24/2 E14/3 E3/4
+2026-03-30 14:03:36,852 - lightrag - INFO -  == LLM cache == saving: hybrid:query:5c1dc3b77f7b64440da3e59e303a17da
+2026-03-30 14:08:50,392 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 63 nodes, 16 edges
+2026-03-30 14:08:50,395 - lightrag - INFO - [] Process 14153 KV load full_docs with 3 records
+2026-03-30 14:08:50,396 - lightrag - INFO - [] Process 14153 KV load text_chunks with 4 records
+2026-03-30 14:08:50,397 - lightrag - INFO - [] Process 14153 KV load full_entities with 3 records
+2026-03-30 14:08:50,397 - lightrag - INFO - [] Process 14153 KV load full_relations with 3 records
+2026-03-30 14:08:50,398 - lightrag - INFO - [] Process 14153 KV load entity_chunks with 63 records
+2026-03-30 14:08:50,400 - lightrag - INFO - [] Process 14153 KV load relation_chunks with 16 records
+2026-03-30 14:08:50,401 - lightrag - INFO - [] Process 14153 KV load llm_response_cache with 10 records
+2026-03-30 14:08:50,401 - lightrag - INFO - [] Process 14153 doc status load doc_status with 3 records
+2026-03-30 14:09:27,761 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-03-30 14:09:27,771 - langfuse - INFO - Startup: Langfuse tracer successfully initialized | public_key=pk-lf-1d3adac7-0329-46c3-9e5d-25387ba97b61 | base_url=https://cloud.langfuse.com | environment=default | sample_rate=1.0 | media_threads=1
+2026-03-30 14:09:39,934 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:2859b8659799d806acff3acc167b57de
+2026-03-30 14:09:39,936 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-03-30 14:09:40,676 - lightrag - INFO - Query nodes: Local, Global, Retrieve, Augmented, Generation (top_k:60, cosine:0.2)
+2026-03-30 14:09:40,688 - lightrag - INFO - Local query: 60 entites, 16 relations
+2026-03-30 14:09:40,688 - lightrag - INFO - Query edges: LightRAG, Query Modes (top_k:60, cosine:0.2)
+2026-03-30 14:09:40,691 - lightrag - INFO - Global query: 25 entites, 16 relations
+2026-03-30 14:09:40,691 - lightrag - INFO - Raw search results: 61 entities, 16 relations, 0 vector chunks
+2026-03-30 14:09:40,698 - lightrag - INFO - After truncation: 61 entities, 16 relations
+2026-03-30 14:09:40,699 - lightrag - INFO - Selecting 4 from 4 entity-related chunks by vector similarity
+2026-03-30 14:09:40,699 - lightrag - INFO - Find no additional relations-related chunks from 16 relations
+2026-03-30 14:09:40,699 - lightrag - INFO - Round-robin merged chunks: 4 -> 4 (deduplicated 0)
+2026-03-30 14:09:40,702 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-03-30 14:09:40,705 - lightrag - INFO - Final context: 61 entities, 16 relations, 4 chunks
+2026-03-30 14:09:40,705 - lightrag - INFO - Final chunks S+F/O: E24/1 E14/2 E23/3 E3/4
+2026-03-30 14:10:43,570 - lightrag - INFO -  == LLM cache == saving: hybrid:query:ede8a305a0f95219f12e9151fcf8794d
+2026-03-30 14:17:49,242 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 63 nodes, 16 edges
+2026-03-30 14:17:49,245 - lightrag - INFO - [] Process 16241 KV load full_docs with 3 records
+2026-03-30 14:17:49,246 - lightrag - INFO - [] Process 16241 KV load text_chunks with 4 records
+2026-03-30 14:17:49,246 - lightrag - INFO - [] Process 16241 KV load full_entities with 3 records
+2026-03-30 14:17:49,246 - lightrag - INFO - [] Process 16241 KV load full_relations with 3 records
+2026-03-30 14:17:49,246 - lightrag - INFO - [] Process 16241 KV load entity_chunks with 63 records
+2026-03-30 14:17:49,247 - lightrag - INFO - [] Process 16241 KV load relation_chunks with 16 records
+2026-03-30 14:17:49,247 - lightrag - INFO - [] Process 16241 KV load llm_response_cache with 12 records
+2026-03-30 14:17:49,248 - lightrag - INFO - [] Process 16241 doc status load doc_status with 3 records
+2026-03-30 14:20:32,407 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 63 nodes, 16 edges
+2026-03-30 14:20:32,410 - lightrag - INFO - [] Process 16838 KV load full_docs with 3 records
+2026-03-30 14:20:32,411 - lightrag - INFO - [] Process 16838 KV load text_chunks with 4 records
+2026-03-30 14:20:32,411 - lightrag - INFO - [] Process 16838 KV load full_entities with 3 records
+2026-03-30 14:20:32,411 - lightrag - INFO - [] Process 16838 KV load full_relations with 3 records
+2026-03-30 14:20:32,411 - lightrag - INFO - [] Process 16838 KV load entity_chunks with 63 records
+2026-03-30 14:20:32,412 - lightrag - INFO - [] Process 16838 KV load relation_chunks with 16 records
+2026-03-30 14:20:32,413 - lightrag - INFO - [] Process 16838 KV load llm_response_cache with 12 records
+2026-03-30 14:20:32,413 - lightrag - INFO - [] Process 16838 doc status load doc_status with 3 records
+2026-03-30 14:20:32,414 - lightrag - INFO - Successfully finalized 12 storages
+2026-03-30 14:20:32,426 - langfuse - INFO - Startup: Langfuse tracer successfully initialized | public_key=pk-lf-1d3adac7-0329-46c3-9e5d-25387ba97b61 | base_url=https://cloud.langfuse.com | environment=default | sample_rate=1.0 | media_threads=1
+2026-03-30 14:22:04,227 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 63 nodes, 16 edges
+2026-03-30 14:22:04,230 - lightrag - INFO - [] Process 17215 KV load full_docs with 3 records
+2026-03-30 14:22:04,230 - lightrag - INFO - [] Process 17215 KV load text_chunks with 4 records
+2026-03-30 14:22:04,230 - lightrag - INFO - [] Process 17215 KV load full_entities with 3 records
+2026-03-30 14:22:04,230 - lightrag - INFO - [] Process 17215 KV load full_relations with 3 records
+2026-03-30 14:22:04,230 - lightrag - INFO - [] Process 17215 KV load entity_chunks with 63 records
+2026-03-30 14:22:04,231 - lightrag - INFO - [] Process 17215 KV load relation_chunks with 16 records
+2026-03-30 14:22:04,231 - lightrag - INFO - [] Process 17215 KV load llm_response_cache with 12 records
+2026-03-30 14:22:04,231 - lightrag - INFO - [] Process 17215 doc status load doc_status with 3 records
+2026-03-30 14:27:17,566 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 63 nodes, 16 edges
+2026-03-30 14:27:17,570 - lightrag - INFO - [] Process 19577 KV load full_docs with 3 records
+2026-03-30 14:27:17,570 - lightrag - INFO - [] Process 19577 KV load text_chunks with 4 records
+2026-03-30 14:27:17,571 - lightrag - INFO - [] Process 19577 KV load full_entities with 3 records
+2026-03-30 14:27:17,571 - lightrag - INFO - [] Process 19577 KV load full_relations with 3 records
+2026-03-30 14:27:17,571 - lightrag - INFO - [] Process 19577 KV load entity_chunks with 63 records
+2026-03-30 14:27:17,572 - lightrag - INFO - [] Process 19577 KV load relation_chunks with 16 records
+2026-03-30 14:27:17,573 - lightrag - INFO - [] Process 19577 KV load llm_response_cache with 12 records
+2026-03-30 14:27:17,573 - lightrag - INFO - [] Process 19577 doc status load doc_status with 3 records
+2026-03-30 14:29:31,153 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 63 nodes, 16 edges
+2026-03-30 14:29:31,157 - lightrag - INFO - [] Process 19903 KV load full_docs with 3 records
+2026-03-30 14:29:31,157 - lightrag - INFO - [] Process 19903 KV load text_chunks with 4 records
+2026-03-30 14:29:31,157 - lightrag - INFO - [] Process 19903 KV load full_entities with 3 records
+2026-03-30 14:29:31,157 - lightrag - INFO - [] Process 19903 KV load full_relations with 3 records
+2026-03-30 14:29:31,158 - lightrag - INFO - [] Process 19903 KV load entity_chunks with 63 records
+2026-03-30 14:29:31,158 - lightrag - INFO - [] Process 19903 KV load relation_chunks with 16 records
+2026-03-30 14:29:31,159 - lightrag - INFO - [] Process 19903 KV load llm_response_cache with 12 records
+2026-03-30 14:29:31,160 - lightrag - INFO - [] Process 19903 doc status load doc_status with 3 records
+2026-03-30 15:13:41,125 - lightrag - INFO - [] Loaded graph from ./data/storage/graph_chunk_entity_relation.graphml with 63 nodes, 16 edges
+2026-03-30 15:13:41,128 - lightrag - INFO - [] Process 21150 KV load full_docs with 3 records
+2026-03-30 15:13:41,129 - lightrag - INFO - [] Process 21150 KV load text_chunks with 4 records
+2026-03-30 15:13:41,129 - lightrag - INFO - [] Process 21150 KV load full_entities with 3 records
+2026-03-30 15:13:41,129 - lightrag - INFO - [] Process 21150 KV load full_relations with 3 records
+2026-03-30 15:13:41,129 - lightrag - INFO - [] Process 21150 KV load entity_chunks with 63 records
+2026-03-30 15:13:41,130 - lightrag - INFO - [] Process 21150 KV load relation_chunks with 16 records
+2026-03-30 15:13:41,130 - lightrag - INFO - [] Process 21150 KV load llm_response_cache with 12 records
+2026-03-30 15:13:41,131 - lightrag - INFO - [] Process 21150 doc status load doc_status with 3 records

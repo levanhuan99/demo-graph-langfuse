@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LightRAG · Visual Guide — Knowledge Graph & Langfuse</title>
+<style>
+  /* ── Reset & Base ─────────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:        #0f1117;
+    --bg2:       #1a1d27;
+    --bg3:       #22263a;
+    --border:    #2e3250;
+    --text:      #e2e8f0;
+    --muted:     #94a3b8;
+    --accent:    #6366f1;
+    --accent2:   #8b5cf6;
+    --green:     #10b981;
+    --yellow:    #f59e0b;
+    --red:       #ef4444;
+    --pink:      #ec4899;
+    --cyan:      #06b6d4;
+    --teal:      #14b8a6;
+    --radius:    12px;
+    --shadow:    0 4px 24px rgba(0,0,0,.5);
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ── Nav ──────────────────────────────────────────────────── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(15,17,23,.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center;
+    gap: 4px; padding: 0 24px; height: 56px;
+    overflow-x: auto;
+  }
+  nav .logo {
+    font-weight: 700; font-size: 15px;
+    background: linear-gradient(135deg, var(--accent), var(--pink));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    white-space: nowrap; margin-right: 16px;
+  }
+  nav a {
+    color: var(--muted); text-decoration: none;
+    padding: 6px 12px; border-radius: 6px;
+    font-size: 13px; white-space: nowrap;
+    transition: background .15s, color .15s;
+  }
+  nav a:hover { background: var(--bg3); color: var(--text); }
+
+  /* ── Layout ───────────────────────────────────────────────── */
+  .page { max-width: 1100px; margin: 0 auto; padding: 40px 24px 80px; }
+
+  /* ── Hero ─────────────────────────────────────────────────── */
+  .hero {
+    text-align: center;
+    padding: 72px 24px 56px;
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99,102,241,.18) 0%, transparent 70%);
+    border-bottom: 1px solid var(--border);
+  }
+  .hero h1 {
+    font-size: clamp(2rem,4vw,3rem); font-weight: 800; letter-spacing: -.5px;
+    background: linear-gradient(135deg, #a5b4fc 0%, #f472b6 50%, #34d399 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+  }
+  .hero p { color: var(--muted); font-size: 17px; max-width: 640px; margin: 0 auto 24px; }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .badge {
+    background: var(--bg3); border: 1px solid var(--border);
+    padding: 4px 12px; border-radius: 20px; font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* ── Section ──────────────────────────────────────────────── */
+  section { padding: 64px 0 0; }
+  .section-label {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--bg3); border: 1px solid var(--border);
+    padding: 4px 12px; border-radius: 20px;
+    font-size: 11px; font-weight: 600; text-transform: uppercase;
+    letter-spacing: .8px; color: var(--accent); margin-bottom: 12px;
+  }
+  h2 {
+    font-size: 1.75rem; font-weight: 700; margin-bottom: 8px;
+    letter-spacing: -.3px;
+  }
+  h3 { font-size: 1.1rem; font-weight: 600; margin: 28px 0 10px; }
+  .lead { color: var(--muted); margin-bottom: 32px; max-width: 700px; }
+
+  /* ── Cards ────────────────────────────────────────────────── */
+  .card {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .card-grid { display: grid; gap: 16px; }
+  .card-grid.col2 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .card-grid.col3 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+
+  /* ── Code ─────────────────────────────────────────────────── */
+  pre {
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: 8px; padding: 16px; overflow-x: auto;
+    font-family: 'Fira Code', 'JetBrains Mono', monospace;
+    font-size: 13px; line-height: 1.6; color: #c9d1d9;
+  }
+  code { font-family: 'Fira Code', monospace; font-size: .9em; }
+  .inline-code {
+    background: var(--bg3); border: 1px solid var(--border);
+    padding: 1px 6px; border-radius: 4px; font-size: .85em;
+    color: var(--cyan);
+  }
+  .kw  { color: #c792ea; }
+  .str { color: #c3e88d; }
+  .cmt { color: #546e7a; font-style: italic; }
+  .num { color: #f78c6c; }
+  .fn  { color: #82aaff; }
+
+  /* ── Diagram ──────────────────────────────────────────────── */
+  .diagram {
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 24px;
+    font-family: monospace; font-size: 13px;
+    line-height: 1.9; overflow-x: auto;
+  }
+
+  /* ── Table ────────────────────────────────────────────────── */
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th { background: var(--bg); color: var(--muted); font-weight: 600; text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  td { padding: 9px 14px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: rgba(255,255,255,.02); }
+
+  /* ── Flow ─────────────────────────────────────────────────── */
+  .flow {
+    display: flex; align-items: center; flex-wrap: wrap; gap: 0;
+    margin: 20px 0;
+  }
+  .flow-box {
+    background: var(--bg3); border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px 16px;
+    font-size: 13px; font-weight: 500; text-align: center;
+    min-width: 100px;
+  }
+  .flow-box.accent { border-color: var(--accent); color: var(--accent); }
+  .flow-box.green  { border-color: var(--green);  color: var(--green);  }
+  .flow-box.yellow { border-color: var(--yellow); color: var(--yellow); }
+  .flow-box.pink   { border-color: var(--pink);   color: var(--pink);   }
+  .flow-box.cyan   { border-color: var(--cyan);   color: var(--cyan);   }
+  .flow-arrow { color: var(--muted); padding: 0 8px; font-size: 18px; }
+
+  /* ── Node demo ────────────────────────────────────────────── */
+  .graph-demo {
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 32px;
+    position: relative; min-height: 320px; overflow: hidden;
+  }
+  .node-dot {
+    position: absolute;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 10px; font-weight: 600; cursor: pointer;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 0 0 2px rgba(255,255,255,.1);
+    border: 2px solid rgba(255,255,255,.2);
+  }
+  .node-dot:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px currentColor;
+    z-index: 10;
+  }
+  .node-label {
+    position: absolute; white-space: nowrap;
+    font-size: 10px; color: var(--text);
+    pointer-events: none;
+  }
+  svg.edges { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+
+  /* ── Langfuse trace ───────────────────────────────────────── */
+  .trace-tree { font-family: monospace; font-size: 13px; line-height: 2; }
+  .trace-row { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+  .trace-row:hover { background: rgba(255,255,255,.03); border-radius: 4px; }
+  .trace-indent { color: var(--border); }
+  .trace-type {
+    padding: 1px 7px; border-radius: 4px; font-size: 11px; font-weight: 600;
+  }
+  .trace-type.llm   { background: rgba(99,102,241,.25); color: #a5b4fc; }
+  .trace-type.span  { background: rgba(16,185,129,.2);  color: #6ee7b7; }
+  .trace-type.trace { background: rgba(245,158,11,.2);  color: #fcd34d; }
+  .trace-meta { color: var(--muted); font-size: 12px; margin-left: auto; }
+
+  /* ── Pill / Tag ───────────────────────────────────────────── */
+  .tag {
+    display: inline-block; padding: 2px 8px; border-radius: 4px;
+    font-size: 11px; font-weight: 600; margin: 2px;
+  }
+  .tag.person { background: rgba(239,68,68,.2); color: #fca5a5; }
+  .tag.org    { background: rgba(20,184,166,.2); color: #5eead4; }
+  .tag.loc    { background: rgba(6,182,212,.2);  color: #67e8f9; }
+  .tag.tech   { background: rgba(16,185,129,.2); color: #6ee7b7; }
+  .tag.concept{ background: rgba(245,158,11,.2); color: #fcd34d; }
+  .tag.event  { background: rgba(167,139,250,.2); color: #c4b5fd; }
+  .tag.product{ background: rgba(236,72,153,.2);  color: #f9a8d4; }
+  .tag.default{ background: rgba(99,102,241,.2);  color: #a5b4fc; }
+
+  /* ── Info box ─────────────────────────────────────────────── */
+  .info-box {
+    border-left: 3px solid; padding: 12px 16px; border-radius: 0 8px 8px 0;
+    margin: 16px 0; font-size: 13.5px;
+  }
+  .info-box.blue  { border-color: var(--cyan);   background: rgba(6,182,212,.07); }
+  .info-box.green { border-color: var(--green);  background: rgba(16,185,129,.07); }
+  .info-box.yellow{ border-color: var(--yellow); background: rgba(245,158,11,.07); }
+
+  /* ── Tabs ─────────────────────────────────────────────────── */
+  .tab-bar { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+  .tab-btn {
+    padding: 8px 16px; border-radius: 6px 6px 0 0; font-size: 13px;
+    background: none; border: none; color: var(--muted); cursor: pointer;
+    border-bottom: 2px solid transparent; margin-bottom: -1px;
+    transition: color .15s, border-color .15s;
+  }
+  .tab-btn.active { color: var(--text); border-bottom-color: var(--accent); }
+  .tab-pane { display: none; }
+  .tab-pane.active { display: block; }
+
+  /* ── Color legend ─────────────────────────────────────────── */
+  .color-legend { display: flex; flex-wrap: wrap; gap: 8px; }
+  .color-item { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+  .color-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+
+  /* ── Progress bar ─────────────────────────────────────────── */
+  .metric-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+  .metric-label { color: var(--muted); font-size: 13px; min-width: 120px; }
+  .metric-bar { flex: 1; height: 6px; background: var(--bg); border-radius: 3px; overflow: hidden; }
+  .metric-fill { height: 100%; border-radius: 3px; transition: width 1s ease; }
+  .metric-value { font-size: 13px; font-weight: 600; min-width: 36px; text-align: right; }
+
+  /* ── Divider ──────────────────────────────────────────────── */
+  hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+
+  /* ── Scroll top ───────────────────────────────────────────── */
+  #topBtn {
+    position: fixed; bottom: 28px; right: 28px;
+    background: var(--accent); color: #fff; border: none;
+    width: 40px; height: 40px; border-radius: 50%;
+    font-size: 18px; cursor: pointer; display: none;
+    align-items: center; justify-content: center;
+    box-shadow: 0 4px 12px rgba(99,102,241,.5);
+    transition: opacity .2s;
+  }
+  #topBtn:hover { background: var(--accent2); }
+
+  /* ── Responsive ───────────────────────────────────────────── */
+  @media (max-width: 600px) {
+    nav a { display: none; }
+    nav a:nth-child(-n+4) { display: block; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAV
+═══════════════════════════════════════════════════════════ -->
+<nav>
+  <span class="logo">🧠 LightRAG Guide</span>
+  <a href="#rag">RAG là gì?</a>
+  <a href="#kg">Knowledge Graph</a>
+  <a href="#entities">Entities & Edges</a>
+  <a href="#viz">Graph Viz</a>
+  <a href="#langfuse">Langfuse</a>
+  <a href="#flow">Full Flow</a>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════════════ -->
+<div class="hero">
+  <h1>LightRAG · Visual Guide</h1>
+  <p>Hiểu toàn bộ hệ thống — từ RAG architecture, Knowledge Graph, Graph Visualization đến Langfuse Observability — trong một trang duy nhất.</p>
+  <div class="badge-row">
+    <span class="badge">📄 63 Nodes</span>
+    <span class="badge">🔗 16 Edges</span>
+    <span class="badge">🦙 llama3:latest</span>
+    <span class="badge">📊 Langfuse Local</span>
+    <span class="badge">🐳 Docker Compose</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 1 · RAG
+═══════════════════════════════════════════════════════════ -->
+<div class="page">
+<section id="rag">
+  <div class="section-label">01 · FOUNDATION</div>
+  <h2>RAG là gì? Và LightRAG khác gì?</h2>
+  <p class="lead">RAG = Retrieval-Augmented Generation. Thay vì LLM chỉ dùng kiến thức đã train sẵn, RAG cho phép LLM <strong>truy xuất thêm tài liệu</strong> để trả lời chính xác hơn.</p>
+
+  <div class="tab-bar">
+    <button class="tab-btn active" onclick="switchTab(event,'rag-traditional')">Traditional RAG</button>
+    <button class="tab-btn" onclick="switchTab(event,'rag-lightrag')">LightRAG</button>
+    <button class="tab-btn" onclick="switchTab(event,'rag-compare')">So sánh</button>
+  </div>
+
+  <div id="rag-traditional" class="tab-pane active">
+    <div class="diagram">
+<span style="color:#6ee7b7">Câu hỏi người dùng</span>: "Machine Learning là gì?"
+        │
+        ▼
+<span style="color:#a5b4fc">Vector Search</span> (tìm kiếm ngữ nghĩa)
+  → So sánh embedding của câu hỏi với chunks trong vector DB
+  → Lấy Top-K chunks gần nhất
+        │
+        ▼
+<span style="color:#fcd34d">Context Injection</span>
+  → Ghép chunks vào prompt: "Dựa vào context sau, trả lời: ..."
+        │
+        ▼
+<span style="color:#f9a8d4">LLM Generate</span>
+  → Trả lời dựa trên chunks được cung cấp
+    </div>
+    <div class="info-box yellow" style="margin-top:16px">
+      ⚠️ <strong>Giới hạn:</strong> Traditional RAG chỉ tìm theo độ tương đồng văn bản. Không hiểu được mối quan hệ giữa các entities. "Google được sáng lập bởi ai?" — nếu câu đó không nằm trong một chunk duy nhất, Traditional RAG có thể fail.
+    </div>
+  </div>
+
+  <div id="rag-lightrag" class="tab-pane">
+    <div class="diagram">
+<span style="color:#6ee7b7">Câu hỏi người dùng</span>: "Machine Learning và AI có liên hệ gì?"
+        │
+        ▼
+<span style="color:#a5b4fc">Keyword Extraction</span> (LLM lần 1)
+  → Extract: ["Machine Learning", "AI", "relationship"]
+        │
+     ┌──┴──┐
+     ▼     ▼
+<span style="color:#fcd34d">Vector Search</span>    <span style="color:#f9a8d4">Graph Traversal</span>
+(chunks/entities)  (theo Knowledge Graph)
+     │              → AI → ML (edge: subset of)
+     └──────┬───────┘
+            ▼
+<span style="color:#34d399">Context Fusion</span>
+  → Kết hợp: vector results + graph context
+        │
+        ▼
+<span style="color:#818cf8">LLM Generate</span> (với context phong phú hơn nhiều)
+    </div>
+    <div class="info-box green" style="margin-top:16px">
+      ✅ <strong>Ưu điểm LightRAG:</strong> Hiểu được mối quan hệ giữa entities qua Knowledge Graph. Trả lời tốt hơn với câu hỏi multi-hop (cần kết nối nhiều thông tin).
+    </div>
+  </div>
+
+  <div id="rag-compare" class="tab-pane">
+    <div class="card">
+    <table>
+      <tr><th>Tiêu chí</th><th>Traditional RAG</th><th>LightRAG</th></tr>
+      <tr><td>Lưu trữ</td><td>Vector DB (chunks)</td><td>Vector DB + Knowledge Graph</td></tr>
+      <tr><td>Tìm kiếm</td><td>Semantic similarity</td><td>Semantic + Graph traversal</td></tr>
+      <tr><td>Hiểu quan hệ</td><td>❌ Không</td><td>✅ Có (entities + relations)</td></tr>
+      <tr><td>Query modes</td><td>1 mode</td><td>5 modes: naive/local/global/hybrid/mix</td></tr>
+      <tr><td>Insert cost</td><td>Thấp (chỉ embed)</td><td>Cao hơn (embed + LLM extract KG)</td></tr>
+      <tr><td>Query quality</td><td>Trung bình</td><td>Cao hơn với câu hỏi phức tạp</td></tr>
+      <tr><td>Offline</td><td>✅ Có thể</td><td>✅ Hoàn toàn với Ollama</td></tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 2 · KNOWLEDGE GRAPH
+═══════════════════════════════════════════════════════════ -->
+<section id="kg">
+  <div class="section-label">02 · KNOWLEDGE GRAPH</div>
+  <h2>Knowledge Graph là gì?</h2>
+  <p class="lead">KG là mạng lưới biểu diễn <strong>kiến thức có cấu trúc</strong>. LightRAG tự động build KG từ documents bằng LLM — không cần label thủ công.</p>
+
+  <h3>📥 Quy trình tự động build KG khi Insert Document</h3>
+
+  <div class="flow" style="flex-wrap:wrap; gap:0; align-items:stretch">
+    <div class="flow-box" style="background:#1a1d27">📄<br><small>Document<br>text</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-box accent">🔪<br><small>Chunking<br>(split)</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-box yellow" style="color:#fcd34d; border-color:#f59e0b">🦙<br><small>LLM<br>Extract</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-box green">🕸<br><small>Build<br>Graph</small></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-box pink" style="color:#f9a8d4; border-color:#ec4899">💾<br><small>Save<br>.graphml</small></div>
+  </div>
+
+  <h3>🔍 LLM Extract — Ví dụ thực tế</h3>
+  <div class="card-grid col2" style="margin-top:8px">
+    <div>
+      <p style="color:var(--muted); font-size:12px; margin-bottom:8px">INPUT — văn bản gốc:</p>
+      <div class="diagram" style="font-size:12px; padding:14px">
+<span style="color:#c3e88d">"Machine Learning is a subset of Artificial
+Intelligence that enables systems to learn
+from data. Alan Turing pioneered the
+theoretical foundations of this field."</span>
+      </div>
+    </div>
+    <div>
+      <p style="color:var(--muted); font-size:12px; margin-bottom:8px">OUTPUT — LLM extract ra:</p>
+      <div class="diagram" style="font-size:12px; padding:14px">
+<span style="color:#a5b4fc">ENTITIES:</span>
+  • <span style="color:#fcd34d">Machine Learning</span>  [concept]
+  • <span style="color:#fcd34d">Artificial Intelligence</span>  [concept]
+  • <span style="color:#f9a8d4">Alan Turing</span>  [person]
+
+<span style="color:#6ee7b7">RELATIONS:</span>
+  AI ──[subset of]──→ Machine Learning
+  Alan Turing ──[pioneer]──→ Machine Learning
+      </div>
+    </div>
+  </div>
+
+  <h3>🗃 Cấu trúc lưu trữ — GraphML</h3>
+  <pre><span class="cmt">&lt;!-- data/storage/graph_chunk_entity_relation.graphml --&gt;</span>
+<span class="kw">&lt;node</span> id=<span class="str">"Machine Learning"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;data</span> key=<span class="str">"entity_type"</span><span class="kw">&gt;</span>concept<span class="kw">&lt;/data&gt;</span>
+  <span class="kw">&lt;data</span> key=<span class="str">"description"</span><span class="kw">&gt;</span>A subset of AI that enables systems to learn...<span class="kw">&lt;/data&gt;</span>
+  <span class="kw">&lt;data</span> key=<span class="str">"source_id"</span><span class="kw">&gt;</span>02_machine_learning.txt<span class="kw">&lt;/data&gt;</span>
+<span class="kw">&lt;/node&gt;</span>
+
+<span class="kw">&lt;edge</span> source=<span class="str">"Artificial Intelligence"</span> target=<span class="str">"Machine Learning"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;data</span> key=<span class="str">"description"</span><span class="kw">&gt;</span>AI is the broader field containing ML as a subset<span class="kw">&lt;/data&gt;</span>
+  <span class="kw">&lt;data</span> key=<span class="str">"keywords"</span><span class="kw">&gt;</span>subset of, concept relationship<span class="kw">&lt;/data&gt;</span>
+  <span class="kw">&lt;data</span> key=<span class="str">"weight"</span><span class="kw">&gt;</span>2.5<span class="kw">&lt;/data&gt;</span>
+<span class="kw">&lt;/edge&gt;</span></pre>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 3 · ENTITIES & EDGES
+═══════════════════════════════════════════════════════════ -->
+<section id="entities">
+  <div class="section-label">03 · ENTITIES &amp; EDGES</div>
+  <h2>Entities &amp; Edges</h2>
+  <p class="lead">Hai thành phần cốt lõi của Knowledge Graph: <strong>Entity</strong> (thực thể — node) và <strong>Edge</strong> (quan hệ — cạnh nối).</p>
+
+  <div class="card-grid col2">
+    <!-- Entity card -->
+    <div class="card">
+      <h3 style="margin-top:0; color: #a5b4fc">⬤ Entity (Node)</h3>
+      <p style="color:var(--muted); font-size:13px; margin-bottom:14px">Một thực thể cụ thể được trích xuất từ văn bản</p>
+      <div class="diagram" style="font-size:12px">
+<span style="color:#6ee7b7">Khi hover vào node trên graph:</span>
+┌──────────────────────────────┐
+│  <span style="color:#fcd34d">Machine Learning</span>            │ ← Tên entity
+│  <span style="color:#a5b4fc">concept</span>                     │ ← Entity type
+│  A subset of AI that enables │
+│  systems to learn and improve│ ← Mô tả
+│  from experience...          │
+└──────────────────────────────┘
+      </div>
+      <div style="margin-top:14px">
+        <p style="font-size:12px; color:var(--muted); margin-bottom:8px">Entity types trong project của bạn:</p>
+        <div>
+          <span class="tag concept">concept · 14</span>
+          <span class="tag default">software · 22</span>
+          <span class="tag org">organization · 10</span>
+          <span class="tag person">person · 3</span>
+          <span class="tag default">method · 5</span>
+          <span class="tag default">knowledgebase · 3</span>
+          <span class="tag event">award · 1</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Edge card -->
+    <div class="card">
+      <h3 style="margin-top:0; color: #6ee7b7">→ Edge (Quan hệ)</h3>
+      <p style="color:var(--muted); font-size:13px; margin-bottom:14px">Mũi tên có hướng nối 2 entities với nhau</p>
+      <div class="diagram" style="font-size:12px">
+<span style="color:#6ee7b7">Khi hover vào edge trên graph:</span>
+┌──────────────────────────────┐
+│  Artificial Intelligence is  │
+│  the broader field that      │ ← Description đầy đủ
+│  encompasses ML as a subset  │
+└──────────────────────────────┘
+
+Label trên đường nối = keywords:
+<span style="color:#fcd34d">AI</span> ──[<span style="color:#f9a8d4">subset of</span>]──→ <span style="color:#fcd34d">Machine Learning</span>
+      </div>
+      <div style="margin-top:14px">
+        <div class="metric-row">
+          <span class="metric-label" style="font-size:12px">source → target</span>
+          <span style="font-size:12px; color:var(--muted)">chiều quan hệ</span>
+        </div>
+        <div class="metric-row">
+          <span class="metric-label" style="font-size:12px">keywords</span>
+          <span style="font-size:12px; color:var(--muted)">tóm tắt ngắn (≤25 ký tự)</span>
+        </div>
+        <div class="metric-row">
+          <span class="metric-label" style="font-size:12px">weight</span>
+          <span style="font-size:12px; color:var(--muted)">độ quan trọng của quan hệ</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3>📊 Dữ liệu thực tế — Graph của project (63 nodes · 16 edges)</h3>
+  <div class="card">
+    <table>
+      <tr><th>Source Entity</th><th>Target Entity</th><th>Keywords</th><th>Ý nghĩa</th></tr>
+      <tr>
+        <td><span class="tag concept">Artificial Intelligence</span></td>
+        <td><span class="tag concept">Machine Learning</span></td>
+        <td><code class="inline-code">subset of</code></td>
+        <td>AI bao gồm ML</td>
+      </tr>
+      <tr>
+        <td><span class="tag concept">Artificial Intelligence</span></td>
+        <td><span class="tag concept">Deep Learning</span></td>
+        <td><code class="inline-code">specialization of</code></td>
+        <td>DL là chuyên môn hóa của AI</td>
+      </tr>
+      <tr>
+        <td><span class="tag concept">Machine Learning</span></td>
+        <td><span class="tag default">RAG</span></td>
+        <td><code class="inline-code">combination of</code></td>
+        <td>RAG kết hợp ML techniques</td>
+      </tr>
+      <tr>
+        <td><span class="tag concept">Machine Learning</span></td>
+        <td><span class="tag person">Alan Turing</span></td>
+        <td><code class="inline-code">pioneer</code></td>
+        <td>Turing tiên phong cho ML</td>
+      </tr>
+      <tr>
+        <td><span class="tag concept">Deep Learning</span></td>
+        <td><span class="tag default">Knowledge Graphs</span></td>
+        <td><code class="inline-code">application of</code></td>
+        <td>KG là ứng dụng DL</td>
+      </tr>
+      <tr>
+        <td><span class="tag org">OpenAI</span></td>
+        <td><span class="tag org">Hugging Face</span></td>
+        <td><code class="inline-code">connection</code></td>
+        <td>Hai tổ chức AI lớn</td>
+      </tr>
+      <tr>
+        <td><span class="tag org">Google DeepMind</span></td>
+        <td><span class="tag org">Meta AI (FAIR)</span></td>
+        <td><code class="inline-code">connection</code></td>
+        <td>Hai research labs</td>
+      </tr>
+    </table>
+  </div>
+
+  <h3>🎯 Kích thước Node = Degree (số connections)</h3>
+  <div class="card">
+    <p style="font-size:13px; color:var(--muted); margin-bottom:16px">Công thức: <code class="inline-code">size = 8 + min(degree × 3, 35)</code></p>
+    <div class="metric-row">
+      <span class="metric-label">Machine Learning</span>
+      <div class="metric-bar"><div class="metric-fill" style="width:68%; background:#6366f1"></div></div>
+      <span class="metric-value" style="color:#a5b4fc">deg=4</span>
+    </div>
+    <div class="metric-row">
+      <span class="metric-label">Artificial Intelligence</span>
+      <div class="metric-bar"><div class="metric-fill" style="width:42%; background:#14b8a6"></div></div>
+      <span class="metric-value" style="color:#5eead4">deg=2</span>
+    </div>
+    <div class="metric-row">
+      <span class="metric-label">Deep Learning</span>
+      <div class="metric-bar"><div class="metric-fill" style="width:42%; background:#14b8a6"></div></div>
+      <span class="metric-value" style="color:#5eead4">deg=2</span>
+    </div>
+    <div class="metric-row">
+      <span class="metric-label">OpenAI</span>
+      <div class="metric-bar"><div class="metric-fill" style="width:20%; background:#f59e0b"></div></div>
+      <span class="metric-value" style="color:#fcd34d">deg=1</span>
+    </div>
+    <div class="metric-row">
+      <span class="metric-label">Alan Turing</span>
+      <div class="metric-bar"><div class="metric-fill" style="width:20%; background:#f59e0b"></div></div>
+      <span class="metric-value" style="color:#fcd34d">deg=1</span>
+    </div>
+    <p style="font-size:12px; color:var(--muted); margin-top:12px">
+      👆 <strong>Node to nhất = quan trọng nhất</strong> — được nhắc đến nhiều nhất và liên quan đến nhiều entities khác nhất.
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 4 · GRAPH VISUALIZATION
+═══════════════════════════════════════════════════════════ -->
+<section id="viz">
+  <div class="section-label">04 · GRAPH VISUALIZATION</div>
+  <h2>Graph Visualization</h2>
+  <p class="lead">LightRAG render Knowledge Graph thành trang HTML tương tác bằng <strong>vis.js Network</strong>. Truy cập tại <code class="inline-code">http://localhost:8010/graph</code>.</p>
+
+  <h3>🎨 Màu sắc Entity Types</h3>
+  <div class="card">
+    <div class="color-legend">
+      <div class="color-item"><div class="color-dot" style="background:#FF6B6B"></div> <span>Person</span> <code class="inline-code">#FF6B6B</code></div>
+      <div class="color-item"><div class="color-dot" style="background:#4ECDC4"></div> <span>Organization</span> <code class="inline-code">#4ECDC4</code></div>
+      <div class="color-item"><div class="color-dot" style="background:#45B7D1"></div> <span>Location</span> <code class="inline-code">#45B7D1</code></div>
+      <div class="color-item"><div class="color-dot" style="background:#96CEB4"></div> <span>Technology</span> <code class="inline-code">#96CEB4</code></div>
+      <div class="color-item"><div class="color-dot" style="background:#FFEAA7"></div> <span>Concept</span> <code class="inline-code">#FFEAA7</code></div>
+      <div class="color-item"><div class="color-dot" style="background:#DDA0DD"></div> <span>Event</span> <code class="inline-code">#DDA0DD</code></div>
+      <div class="color-item"><div class="color-dot" style="background:#FD79A8"></div> <span>Product</span> <code class="inline-code">#FD79A8</code></div>
+      <div class="color-item"><div class="color-dot" style="background:#74b9ff"></div> <span>Default (software, method...)</span> <code class="inline-code">#74b9ff</code></div>
+    </div>
+    <div class="info-box yellow" style="margin-top:14px">
+      ⚠️ LightRAG không giới hạn entity types — LLM tự đặt tên (software, method, knowledgebase...). Các types không nằm trong 8 loại chuẩn sẽ hiển thị màu <strong>xanh nhạt (default)</strong>.
+    </div>
+  </div>
+
+  <h3>⚙️ Force Layout vs Hierarchical Layout</h3>
+  <div class="card-grid col2">
+    <div class="card">
+      <h3 style="margin-top:0; color:#a5b4fc">⚛️ Force Layout (mặc định)</h3>
+      <p style="font-size:13px; color:var(--muted); margin-bottom:12px">Physics simulation — nodes tự đẩy/kéo nhau</p>
+      <div class="diagram" style="font-size:12px; padding:14px">
+        [OpenAI]───[Hugging Face]
+
+[Alan Turing]─[<span style="color:#fcd34d">Machine Learning</span>]─[Deep Learning]
+                       │
+             [Artificial Intelligence]
+
+<span style="color:#6ee7b7">→ Nodes liên kết nhiều = co cụm</span>
+<span style="color:#6ee7b7">→ Nodes riêng lẻ = bị đẩy ra xa</span>
+      </div>
+      <p style="font-size:12px; margin-top:10px; color:var(--muted)">✅ Dùng khi: Tìm clusters, hub nodes, tổng quan</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0; color:#6ee7b7">🏗 Hierarchical Layout</h3>
+      <p style="font-size:13px; color:var(--muted); margin-bottom:12px">Sắp xếp theo tầng top-down</p>
+      <div class="diagram" style="font-size:12px; padding:14px">
+      [<span style="color:#fcd34d">Artificial Intelligence</span>]
+              │           │
+    [Machine Learning] [Deep Learning]
+            │                  │
+   [RAG] [Alan Turing]  [Knowledge Graphs]
+
+<span style="color:#6ee7b7">→ Thấy rõ cấu trúc phân cấp</span>
+<span style="color:#6ee7b7">→ "Cái gì là nền tảng của cái gì"</span>
+      </div>
+      <p style="font-size:12px; margin-top:10px; color:var(--muted)">✅ Dùng khi: Trace dependency, phân cấp khái niệm</p>
+    </div>
+  </div>
+
+  <h3>🗺 Các Pattern Phổ Biến trong Graph</h3>
+  <div class="card-grid col3">
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#a5b4fc; margin-bottom:8px">⭐ Star Pattern</p>
+      <div class="diagram" style="font-size:11px; padding:10px; text-align:center">
+     [B]
+      |
+[A]─[<span style="color:#fcd34d">Hub</span>]─[C]
+      |
+     [D]
+      </div>
+      <p style="font-size:12px; color:var(--muted); margin-top:8px">Hub là entity trung tâm. Ví dụ: <em>Machine Learning</em> trong graph của bạn.</p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#6ee7b7; margin-bottom:8px">⛓ Chain Pattern</p>
+      <div class="diagram" style="font-size:11px; padding:10px; text-align:center">
+[A]→[B]→[C]→[D]
+      </div>
+      <p style="font-size:12px; color:var(--muted); margin-top:8px">Chuỗi phụ thuộc. Ví dụ: <em>AI → ML → RAG</em>.</p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#f59e0b; margin-bottom:8px">🏝 Isolated Node</p>
+      <div class="diagram" style="font-size:11px; padding:10px; text-align:center">
+[A]─[B]─[C]   [<span style="color:#ef4444">Z</span>]
+      </div>
+      <p style="font-size:12px; color:var(--muted); margin-top:8px">Entity được nhắc đến nhưng chưa có quan hệ rõ ràng với entity khác.</p>
+    </div>
+  </div>
+
+  <h3>🖥 Giao diện UI — Các thành phần</h3>
+  <div class="card" style="font-family:monospace; font-size:13px; line-height:1.9">
+    <pre style="border:none; background:none; padding:0; color:var(--text)">┌─────────────────────────────────────────────────────────────────┐
+│  🧠 LightRAG — Knowledge Graph Visualization           vis.js   │  ← Header
+├─────────────────────────────────────────────────────────────────┤
+│  [<span style="color:#6ee7b7">🔍 Tìm kiếm node…</span>] [Tìm] [↺ Reset] [⟳ Reload] [Layout▼] [Type▼] │  ← Controls
+├─────────────────────────────────────────────────────────────────┤
+│  Nodes: <span style="color:#a5b4fc">63</span>   Edges: <span style="color:#a5b4fc">16</span>   Status: <span style="color:#6ee7b7">✅ Ready</span>                      │  ← Stats bar
+├─────────────────────────────────────────────────────────────────┤
+│                                                ┌─────────────┐  │
+│              [Graph Canvas]                    │ Entity Types│  │
+│                                                │ ● Person    │  │
+│                                                │ ● Org...    │  │
+│                                                └─────────────┘  │
+└─────────────────────────────────────────────────────────────────┘</pre>
+    <table style="margin-top:12px; font-size:12px">
+      <tr><th>Control</th><th>Chức năng</th></tr>
+      <tr><td>🔍 Search</td><td>Tìm node theo tên hoặc description → graph zoom + highlight</td></tr>
+      <tr><td>↺ Reset</td><td>Fit toàn bộ graph vào viewport</td></tr>
+      <tr><td>⟳ Reload</td><td>Gọi lại API để lấy data mới nhất sau khi insert docs</td></tr>
+      <tr><td>Layout ▼</td><td>Chuyển giữa Force Layout và Hierarchical</td></tr>
+      <tr><td>Type ▼</td><td>Filter chỉ hiển thị một loại entity</td></tr>
+    </table>
+  </div>
+
+  <h3>📖 Cách đọc graph hiệu quả — 6 bước</h3>
+  <div class="card-grid col2">
+    <div class="card"><p style="font-size:12px; font-weight:700; color:#a5b4fc; margin-bottom:6px">① Nhìn tổng quan → tìm Hub nodes</p><p style="font-size:13px; color:var(--muted)">Node to nhất = entity quan trọng nhất. Hover để đọc description.</p></div>
+    <div class="card"><p style="font-size:12px; font-weight:700; color:#6ee7b7; margin-bottom:6px">② Đọc clusters → tìm nhóm kiến thức</p><p style="font-size:13px; color:var(--muted)">Các node co cụm lại = cùng chủ đề. Mỗi cụm = một domain kiến thức.</p></div>
+    <div class="card"><p style="font-size:12px; font-weight:700; color:#f59e0b; margin-bottom:6px">③ Follow arrows → trace relationships</p><p style="font-size:13px; color:var(--muted)">Đọc mũi tên như câu văn: A → B = "A liên quan đến B theo hướng..."</p></div>
+    <div class="card"><p style="font-size:12px; font-weight:700; color:#ec4899; margin-bottom:6px">④ Dùng Type Filter → deep-dive</p><p style="font-size:13px; color:var(--muted)">Lọc Organization để chỉ thấy các tổ chức. Tránh bị overwhelm.</p></div>
+    <div class="card"><p style="font-size:12px; font-weight:700; color:#06b6d4; margin-bottom:6px">⑤ Search → navigate nhanh</p><p style="font-size:13px; color:var(--muted)">Gõ tên entity → graph tự zoom + highlight node đó.</p></div>
+    <div class="card"><p style="font-size:12px; font-weight:700; color:#8b5cf6; margin-bottom:6px">⑥ Switch Hierarchical → phân cấp</p><p style="font-size:13px; color:var(--muted)">Xem "cái gì là nền tảng của cái gì". Tốt cho graph AI concepts.</p></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 5 · LANGFUSE
+═══════════════════════════════════════════════════════════ -->
+<section id="langfuse">
+  <div class="section-label">05 · OBSERVABILITY</div>
+  <h2>Langfuse — LLM Observability</h2>
+  <p class="lead">Langfuse theo dõi, debug và tối ưu <strong>toàn bộ LLM calls</strong> trong LightRAG — từng prompt, response, latency, token usage. Hiện chạy <strong>local</strong> qua Docker.</p>
+
+  <div class="card-grid col2" style="margin-bottom:24px">
+    <div class="card">
+      <h3 style="margin-top:0; color:#fcd34d">🌐 Cloud (cũ)</h3>
+      <div class="diagram" style="font-size:12px; padding:12px">
+LightRAG → <span style="color:#ef4444">cloud.langfuse.com</span>
+        ✗ Cần internet
+        ✗ Phụ thuộc bên thứ 3
+        ✗ Không dùng được khi deploy offline
+      </div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0; color:#6ee7b7">🐳 Local Docker (hiện tại)</h3>
+      <div class="diagram" style="font-size:12px; padding:12px">
+LightRAG → <span style="color:#6ee7b7">localhost:3100</span>
+        ✅ Hoàn toàn offline
+        ✅ Data không ra ngoài
+        ✅ Deploy không phụ thuộc ai
+      </div>
+    </div>
+  </div>
+
+  <h3>🏗 Kiến trúc tích hợp</h3>
+  <div class="diagram">
+┌──────────────────────────────────────────────────────────────────┐
+│                  LightRAG Learning Service                       │
+│                                                                  │
+│  ┌──────────────┐   llm_model_func   ┌────────────────────────┐ │
+│  │ LightRAGSvc  │ ─────────────────► │  <span style="color:#a5b4fc">traced_llm_func</span>      │ │
+│  │  insert()    │                    │  (langfuse.openai wrap) │ │
+│  │  query()     │                    └───────────┬────────────┘ │
+│  └──────────────┘                               │               │
+│                                     Ollama OpenAI-compat API    │
+│                                     http://localhost:11434/v1   │
+└─────────────────────────────────────────────────┼───────────────┘
+                                                  │
+                             ┌────────────────────▼──────────────┐
+                             │   <span style="color:#fcd34d">Ollama</span> (llama3:latest)         │
+                             └───────────────────────────────────┘
+                                                  │
+                              (OTLP auto export)  │
+                             ┌────────────────────▼──────────────┐
+                             │   <span style="color:#6ee7b7">Langfuse Local</span> (port 3100)     │
+                             │   Postgres + ClickHouse + Redis   │
+                             └───────────────────────────────────┘
+  </div>
+
+  <h3>📊 Trace View trên Langfuse Dashboard</h3>
+  <div class="card">
+    <p style="font-size:12px; color:var(--muted); margin-bottom:12px">Khi gọi <code class="inline-code">POST /api/query</code> với mode=hybrid:</p>
+    <div class="trace-tree">
+      <div class="trace-row">
+        <span class="trace-type trace">TRACE</span>
+        <span>"LightRAG Query"</span>
+        <span class="trace-meta">11.0s total</span>
+      </div>
+      <div class="trace-row" style="padding-left:20px">
+        <span class="trace-indent">├──</span>
+        <span class="trace-type llm">LLM</span>
+        <span>chat.completions [llama3:latest]</span>
+        <span class="trace-meta" style="color:#fcd34d">2.3s · 560 tokens</span>
+      </div>
+      <div class="trace-row" style="padding-left:40px">
+        <span class="trace-indent">├──</span>
+        <span style="font-size:12px; color:var(--muted)">Input: "Extract keywords from: What is ML?"</span>
+      </div>
+      <div class="trace-row" style="padding-left:40px">
+        <span class="trace-indent">└──</span>
+        <span style="font-size:12px; color:var(--muted)">Output: keywords → ["ML", "AI", "learning"]</span>
+      </div>
+      <div class="trace-row" style="padding-left:20px">
+        <span class="trace-indent">└──</span>
+        <span class="trace-type llm">LLM</span>
+        <span>chat.completions [llama3:latest]</span>
+        <span class="trace-meta" style="color:#6ee7b7">8.7s · 4,153 tokens</span>
+      </div>
+      <div class="trace-row" style="padding-left:40px">
+        <span class="trace-indent">├──</span>
+        <span style="font-size:12px; color:var(--muted)">Input: "&lt;graph context&gt; Answer: What is ML?"</span>
+      </div>
+      <div class="trace-row" style="padding-left:40px">
+        <span class="trace-indent">└──</span>
+        <span style="font-size:12px; color:var(--muted)">Output: "Machine Learning is a subset of AI..."</span>
+      </div>
+    </div>
+    <p style="font-size:12px; color:var(--muted); margin-top:12px">
+      ✅ Thấy chính xác LLM call nào tốn nhiều tokens/thời gian nhất.
+    </p>
+  </div>
+
+  <h3>💰 Token Usage Benchmark</h3>
+  <div class="card-grid col2">
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#a5b4fc; margin-bottom:12px">📥 Insert 1 Document (~3,000 chars)</p>
+      <div class="metric-row">
+        <span class="metric-label" style="font-size:12px">Entity extraction</span>
+        <div class="metric-bar"><div class="metric-fill" style="width:75%; background:#6366f1"></div></div>
+        <span class="metric-value" style="font-size:12px; color:#a5b4fc">~12K</span>
+      </div>
+      <div class="metric-row">
+        <span class="metric-label" style="font-size:12px">Relation summary</span>
+        <div class="metric-bar"><div class="metric-fill" style="width:30%; background:#8b5cf6"></div></div>
+        <span class="metric-value" style="font-size:12px; color:#c4b5fd">~3.5K</span>
+      </div>
+      <p style="font-size:11px; color:var(--muted); margin-top:8px">Tổng: ~10K–20K tokens · 2–5 phút</p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#6ee7b7; margin-bottom:12px">🔍 Query (hybrid mode)</p>
+      <div class="metric-row">
+        <span class="metric-label" style="font-size:12px">Keyword extract</span>
+        <div class="metric-bar"><div class="metric-fill" style="width:15%; background:#10b981"></div></div>
+        <span class="metric-value" style="font-size:12px; color:#6ee7b7">~500</span>
+      </div>
+      <div class="metric-row">
+        <span class="metric-label" style="font-size:12px">Context + gen</span>
+        <div class="metric-bar"><div class="metric-fill" style="width:65%; background:#14b8a6"></div></div>
+        <span class="metric-value" style="font-size:12px; color:#5eead4">~6K</span>
+      </div>
+      <p style="font-size:11px; color:var(--muted); margin-top:8px">Tổng: ~3.5K–8.5K tokens · 15–45 giây</p>
+    </div>
+  </div>
+
+  <h3>⚙️ Stack Docker Compose (docker-compose.langfuse.yml)</h3>
+  <div class="card-grid col3">
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#a5b4fc; margin-bottom:4px">🌐 langfuse-web</p>
+      <p style="font-size:12px; color:var(--muted)">UI Dashboard tại <code class="inline-code">:3100</code></p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#6ee7b7; margin-bottom:4px">⚙️ langfuse-worker</p>
+      <p style="font-size:12px; color:var(--muted)">Background jobs, xử lý ingestion</p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#fcd34d; margin-bottom:4px">🗄 PostgreSQL</p>
+      <p style="font-size:12px; color:var(--muted)">Database chính, lưu metadata</p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#f9a8d4; margin-bottom:4px">📊 ClickHouse</p>
+      <p style="font-size:12px; color:var(--muted)">Time-series trace data, analytics</p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#c4b5fd; margin-bottom:4px">🪣 MinIO</p>
+      <p style="font-size:12px; color:var(--muted)">Blob storage (thay S3), media</p>
+    </div>
+    <div class="card">
+      <p style="font-size:12px; font-weight:700; color:#67e8f9; margin-bottom:4px">⚡ Redis</p>
+      <p style="font-size:12px; color:var(--muted)">Queue, cache, pub/sub</p>
+    </div>
+  </div>
+
+  <h3>🔑 Config trong .env</h3>
+  <pre><span class="cmt"># Bật tracing</span>
+<span class="kw">LANGFUSE_ENABLE_TRACE</span>=<span class="str">true</span>
+
+<span class="cmt"># Keys được headless-init sẵn trong docker-compose.langfuse.yml</span>
+<span class="cmt"># → Không cần đăng nhập thủ công</span>
+<span class="kw">LANGFUSE_SECRET_KEY</span>=<span class="str">sk-lf-a8bfa074-3f22-4fd5-9610-eb46ac6b89d0</span>
+<span class="kw">LANGFUSE_PUBLIC_KEY</span>=<span class="str">pk-lf-6b382b2d-587e-40c6-869c-3d97e6cdbf99</span>
+<span class="kw">LANGFUSE_HOST</span>=<span class="str">http://localhost:3100</span>   <span class="cmt"># ← local, không phụ thuộc cloud</span></pre>
+
+  <div class="info-box blue">
+    🔐 <strong>Login local:</strong> Mở <code class="inline-code">http://localhost:3100</code> → Email: <code class="inline-code">admin@local.dev</code> · Password: <code class="inline-code">admin1234</code>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 6 · FULL FLOW
+═══════════════════════════════════════════════════════════ -->
+<section id="flow">
+  <div class="section-label">06 · FULL FLOW</div>
+  <h2>Full System Flow</h2>
+  <p class="lead">Toàn bộ vòng đời của một request trong LightRAG — từ khởi động đến nhận kết quả có tracing.</p>
+
+  <div class="card">
+  <div class="diagram" style="line-height:2.1">
+<span style="color:#f59e0b; font-weight:bold">[ STARTUP ]</span>
+   │
+   ├─ docker compose -f docker-compose.langfuse.yml up -d
+   │   → Langfuse local tại <span style="color:#6ee7b7">http://localhost:3100</span>
+   │
+   ├─ ollama serve  (llama3:latest + nomic-embed-text)
+   │
+   └─ python main.py
+       → LightRAGService init với traced_llm_func (LANGFUSE_ENABLE_TRACE=true)
+       → FastAPI server tại <span style="color:#6ee7b7">http://localhost:8010</span>
+
+<span style="color:#a5b4fc; font-weight:bold">[ INSERT DOCUMENT ]</span>
+   │
+   POST /api/insert  {"text": "Machine Learning is..."}
+   │
+   ├─ LightRAG chunks text
+   ├─ Embed chunks → NanoVectorDB
+   ├─ LLM call #1 → Extract entities & relations  → <span style="color:#fcd34d">Langfuse trace</span>
+   ├─ LLM call #2 → Relation summaries             → <span style="color:#fcd34d">Langfuse trace</span>
+   └─ Save → graph_chunk_entity_relation.graphml
+
+<span style="color:#ec4899; font-weight:bold">[ QUERY ]</span>
+   │
+   POST /api/query  {"question": "What is ML?", "mode": "hybrid"}
+   │
+   ├─ LLM call #1 → Keyword extraction             → <span style="color:#fcd34d">Langfuse trace</span>
+   ├─ Vector search → top chunks
+   ├─ Graph traversal → related entities/relations
+   ├─ LLM call #2 → Generate answer with context   → <span style="color:#fcd34d">Langfuse trace</span>
+   └─ Response: "Machine Learning is a subset of AI..."
+
+<span style="color:#6ee7b7; font-weight:bold">[ VISUALIZE ]</span>
+   │
+   GET /graph  → vis.js interactive graph
+   GET /api/graph/data  → raw JSON (nodes + edges)
+   GET /api/kg/stats    → {nodes: 63, edges: 16, ...}
+
+<span style="color:#8b5cf6; font-weight:bold">[ OBSERVE (Langfuse) ]</span>
+   │
+   http://localhost:3100
+   → Traces tab: xem toàn bộ LLM call chains
+   → Dashboard: token usage, latency, cost theo thời gian
+  </div>
+  </div>
+
+  <h3>🚀 Quick Start Commands</h3>
+  <pre><span class="cmt"># 1. Khởi động Langfuse local</span>
+<span class="fn">docker</span> compose -f docker-compose.langfuse.yml up -d
+
+<span class="cmt"># 2. Khởi động Ollama (nếu chưa chạy)</span>
+<span class="fn">ollama</span> serve <span class="cmt">&amp;</span>
+<span class="fn">ollama</span> pull llama3:latest
+<span class="fn">ollama</span> pull nomic-embed-text
+
+<span class="cmt"># 3. Chạy LightRAG service</span>
+<span class="fn">python</span> main.py
+
+<span class="cmt"># 4. Insert sample documents</span>
+<span class="fn">python</span> insert_docs.py
+
+<span class="cmt"># 5. Test query</span>
+<span class="fn">curl</span> -X POST http://localhost:8010/api/query \
+  -H <span class="str">"Content-Type: application/json"</span> \
+  -d <span class="str">'{"question": "What is Machine Learning?", "mode": "hybrid"}'</span>
+
+<span class="cmt"># 6. Xem graph</span>
+<span class="fn">open</span> http://localhost:8010/graph
+
+<span class="cmt"># 7. Xem Langfuse traces</span>
+<span class="fn">open</span> http://localhost:3100  <span class="cmt"># admin@local.dev / admin1234</span></pre>
+
+  <h3>🩺 Troubleshooting nhanh</h3>
+  <div class="card">
+    <table>
+      <tr><th>Vấn đề</th><th>Nguyên nhân</th><th>Giải pháp</th></tr>
+      <tr>
+        <td><code class="inline-code">langfuse_enabled: false</code></td>
+        <td><code class="inline-code">.env</code> chưa load</td>
+        <td>Restart <code class="inline-code">python main.py</code></td>
+      </tr>
+      <tr>
+        <td>Không thấy traces</td>
+        <td>Key sai hoặc Langfuse chưa ready</td>
+        <td>Kiểm tra <code class="inline-code">curl localhost:3100/api/public/health</code></td>
+      </tr>
+      <tr>
+        <td>Graph trống</td>
+        <td>Chưa insert documents</td>
+        <td>Chạy <code class="inline-code">python insert_docs.py</code></td>
+      </tr>
+      <tr>
+        <td>Ollama timeout</td>
+        <td>VRAM không đủ</td>
+        <td>Giảm <code class="inline-code">num_ctx=16384</code> trong <code class="inline-code">.env</code></td>
+      </tr>
+      <tr>
+        <td>Port 3000 bị chiếm</td>
+        <td>Có app khác dùng :3000</td>
+        <td>Langfuse đã được đổi sang <code class="inline-code">:3100</code></td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<hr style="margin-top:64px" />
+<p style="text-align:center; color:var(--muted); font-size:13px; padding-bottom:40px">
+  Generated from project docs — LightRAG Learning · 63 nodes · 16 edges · Langfuse v3.162.0 Local
+</p>
+</div><!-- .page -->
+
+<!-- Scroll to top button -->
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  // Tab switching
+  function switchTab(e, id) {
+    const bar = e.target.closest('.tab-bar');
+    bar.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+    const section = bar.nextElementSibling;
+    let pane = section;
+    // find all tab panes in the same container
+    let container = bar.parentElement;
+    container.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    container.querySelector('#' + id).classList.add('active');
+  }
+
+  // Scroll to top button
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', () => {
+    topBtn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+  });
+
+  // Animate metric bars on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.metric-fill').forEach(bar => {
+          const w = bar.style.width;
+          bar.style.width = '0';
+          requestAnimationFrame(() => { bar.style.width = w; });
+        });
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.card').forEach(c => observer.observe(c));
+</script>
+</body>
+</html>

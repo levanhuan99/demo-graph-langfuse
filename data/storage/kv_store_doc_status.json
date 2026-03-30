@@ -1,0 +1,54 @@
+{
+  "01_ai_overview": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-db99ef6a9ce577bc187f72ba1a227bf9"
+    ],
+    "content_summary": "Artificial Intelligence: An Overview\n\nArtificial Intelligence (AI) is a branch of computer science that focuses on creating\nintelligent machines capable of performing tasks that typically require human intelligence.\nAI was formally founded as a field...",
+    "content_length": 4291,
+    "created_at": "2026-03-30T06:53:15.900925+00:00",
+    "updated_at": "2026-03-30T06:55:24.631381+00:00",
+    "file_path": "data/sample_docs/01_ai_overview.txt",
+    "track_id": "insert_20260330_135315_865a5863",
+    "metadata": {
+      "processing_start_time": 1774853595,
+      "processing_end_time": 1774853724
+    }
+  },
+  "02_machine_learning": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e6624ae93b93cd37172add53233fb38a"
+    ],
+    "content_summary": "Machine Learning: Concepts, Algorithms, and Applications\n\nMachine Learning (ML) is a subset of Artificial Intelligence that enables computers to\nlearn from data without being explicitly programmed for each task. The field was pioneered\nby Alan Turing...",
+    "content_length": 4924,
+    "created_at": "2026-03-30T06:55:24.651079+00:00",
+    "updated_at": "2026-03-30T06:57:18.284774+00:00",
+    "file_path": "data/sample_docs/02_machine_learning.txt",
+    "track_id": "insert_20260330_135524_eaac991c",
+    "metadata": {
+      "processing_start_time": 1774853724,
+      "processing_end_time": 1774853838
+    }
+  },
+  "03_rag_and_knowledge_graphs": {
+    "status": "processed",
+    "chunks_count": 2,
+    "chunks_list": [
+      "chunk-76b577f520cfc227820f72cbe4a51de5",
+      "chunk-ca969e9b7c5df7881df7f41317116fbf"
+    ],
+    "content_summary": "RAG Systems and Knowledge Graphs in Modern AI Applications\n\nRetrieval-Augmented Generation (RAG) Overview\n\nRetrieval-Augmented Generation (RAG) is a hybrid AI framework that combines the strengths\nof retrieval-based systems with generative language m...",
+    "content_length": 5718,
+    "created_at": "2026-03-30T06:57:18.308152+00:00",
+    "updated_at": "2026-03-30T07:00:51.261634+00:00",
+    "file_path": "data/sample_docs/03_rag_and_knowledge_graphs.txt",
+    "track_id": "insert_20260330_135718_7dd39420",
+    "metadata": {
+      "processing_start_time": 1774853838,
+      "processing_end_time": 1774854051
+    }
+  }
+}
